@@ -1,0 +1,2928 @@
+{
+  "ranAt": "2026-12-14T01:25:15.633Z",
+  "provider": "anthropic",
+  "search": "local",
+  "answers": "none",
+  "lookup": true,
+  "notes": true,
+  "set": "everything",
+  "totals": {
+    "all": {
+      "cases": 64,
+      "line": 60,
+      "subheading": 61,
+      "heading": 64,
+      "unfinished": 0,
+      "searchLine": 24,
+      "searchHeading": 39,
+      "questions": 0,
+      "toolCalls": 4.3,
+      "seconds": 13.5,
+      "modelCalls": 6.3,
+      "inputTokens": 22669,
+      "outputTokens": 2232
+    },
+    "development": {
+      "cases": 24,
+      "line": 24,
+      "subheading": 24,
+      "heading": 24,
+      "unfinished": 0,
+      "searchLine": 12,
+      "searchHeading": 13,
+      "questions": 0,
+      "toolCalls": 4.1,
+      "seconds": 12.7,
+      "modelCalls": 6,
+      "inputTokens": 21387,
+      "outputTokens": 2116
+    },
+    "held-out": {
+      "cases": 24,
+      "line": 22,
+      "subheading": 23,
+      "heading": 24,
+      "unfinished": 0,
+      "searchLine": 9,
+      "searchHeading": 18,
+      "questions": 0,
+      "toolCalls": 3.8,
+      "seconds": 11.5,
+      "modelCalls": 5.8,
+      "inputTokens": 18314,
+      "outputTokens": 1943
+    },
+    "hard": {
+      "cases": 16,
+      "line": 14,
+      "subheading": 14,
+      "heading": 16,
+      "unfinished": 0,
+      "searchLine": 3,
+      "searchHeading": 8,
+      "questions": 0,
+      "toolCalls": 5.5,
+      "seconds": 17.8,
+      "modelCalls": 7.5,
+      "inputTokens": 31124,
+      "outputTokens": 2841
+    }
+  },
+  "cases": [
+    {
+      "product": "men's leather hiking boots",
+      "code": "6403.91.60",
+      "set": "development",
+      "got": "6403.91.60",
+      "path": [
+        "Footwear with outer soles of rubber, plastics, leather or composition leather and uppers of leather",
+        "Other footwear",
+        "Covering the ankle",
+        "Other",
+        "Other",
+        "For men, youths and boys"
+      ],
+      "asked": [],
+      "toolCalls": 7,
+      "modelCalls": 9,
+      "inputTokens": 41243,
+      "outputTokens": 2326,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"men's hiking boots with leather uppers and rubber soles\"",
+        "Opened heading 6403",
+        "Went into \"Other footwear\"",
+        "Went into \"Covering the ankle\"",
+        "Went into \"Other\"",
+        "Went into \"Other\"",
+        "Settled on 6403.91.60",
+        "Worked out the duty at 8.5%"
+      ],
+      "error": null,
+      "searched": "6405.10.00",
+      "reasoning": "Leather uppers and a rubber or plastic outer sole put the boots in heading 6403. Hiking is not one of the sporting activities in subheading note 1, so they are not sports footwear, and as high-cut boots they cover the ankle, which places them under 6403.91. Being men's footwear, they fall under the \"For men, youths and boys\" line 6403.91.60.",
+      "assumed": [
+        "Not given: whether the boots are welt construction (welt footwear under additional U.S. note 1 means the welt is sewn to the insole lip and the outsole sewn or cemented to the welt). I took them as not welt. If they are welt footwear, the line would be 6403.91.30 (welt footwear, rate 5%) instead of 6403.91.60 (rate 8.5%). Also assumed: the boots cover the ankle, have no protective metal toe-cap, and have a rubber or plastic outer sole, not leather."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 17
+    },
+    {
+      "product": "a smartphone",
+      "code": "8517.13.00",
+      "set": "development",
+      "got": "8517.13.00",
+      "path": [
+        "Telephone sets, including smartphones and other telephones for cellular networks or for other wireless networks; other apparatus for the transmission or reception of voice, images or other data, including apparatus for communication in a wired or wireless network (such as a local or wide area network), other than transmission or reception apparatus of heading 8443, 8525, 8527 or 8528; parts thereof",
+        "Telephone sets, including smartphones and other telephones for cellular networks or for other wireless networks",
+        "Smartphones"
+      ],
+      "asked": [],
+      "toolCalls": 4,
+      "modelCalls": 6,
+      "inputTokens": 21788,
+      "outputTokens": 2326,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"smartphone telephone for cellular networks\"",
+        "Opened heading 8517",
+        "Went into \"Telephone sets, including smartphones and other telephones for cellular networks or for other wireless networks\"",
+        "Settled on 8517.13.00",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "8517.18.00",
+      "reasoning": "Heading 8517 covers telephone sets for cellular networks, including smartphones. Chapter 85 Note 5 defines a smartphone as a cellular telephone with a mobile operating system that runs multiple applications, including third-party apps, and the goods meet that definition as a smartphone. Subheading 8517.13 names smartphones directly, so 8517.13.00 is more specific than the general cellular telephone line 8517.14.",
+      "assumed": [
+        "You gave only \"a smartphone\", so I took it to be a cellular telephone with a mobile operating system that runs third-party applications, as Note 5 requires. If the device did not have such an OS, Note 5 would not be met and the goods would fall to 8517.14 (other cellular telephones) instead."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": true
+      },
+      "seconds": 14.9
+    },
+    {
+      "product": "a laptop computer",
+      "code": "8471.30.01",
+      "set": "development",
+      "got": "8471.30.01",
+      "path": [
+        "Automatic data processing machines and units thereof; magnetic or optical readers, machines for transcribing data onto data media in coded form and machines for processing such data, not elsewhere specified or included",
+        "Portable automatic data processing machines, weighing not more than 10 kg, consisting of at least a central processing unit, a keyboard and a display"
+      ],
+      "asked": [],
+      "toolCalls": 3,
+      "modelCalls": 5,
+      "inputTokens": 14362,
+      "outputTokens": 1960,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"portable automatic data processing machine laptop computer weighing not more than 10 kg with central processing unit, keyboard and display\"",
+        "Opened heading 8471",
+        "Settled on 8471.30.01",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "8471.30.01",
+      "reasoning": "A laptop is a portable automatic data processing machine: it is freely programmable, stores its programs, and has a central processing unit, a keyboard and a display together in one unit. Heading 8471 covers it under Chapter 84 note 6, and subheading 8471.30 names the portable machine weighing not more than 10 kg, which is the line that fits. The other options (8471.50, 8471.60, 8471.70, 8471.80, 8471.90) cover processing units, separate input/output units, storage units, other units, or parts, none of which describes a complete laptop.",
+      "assumed": [
+        "The weight was not given. I took it as not more than 10 kg, which is typical for a laptop. Had the unit weighed more than 10 kg, the choice would have moved to 8471.41 or 8471.49 (other data processing machines), which is not the usual case for a laptop. The brand, model and whether it is a tablet-style device were also not given. I took it as an ordinary laptop with a keyboard and display, not a tablet."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 12
+    },
+    {
+      "product": "a bag of roasted coffee beans",
+      "code": "0901.21.00",
+      "set": "development",
+      "got": "0901.21.00",
+      "path": [
+        "Coffee, whether or not roasted or decaffeinated; coffee husks and skins; coffee substitutes containing coffee in any proportion",
+        "Coffee, roasted",
+        "Not decaffeinated"
+      ],
+      "asked": [],
+      "toolCalls": 4,
+      "modelCalls": 5,
+      "inputTokens": 15159,
+      "outputTokens": 1731,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"roasted coffee beans, not decaffeinated\"",
+        "Opened heading 0901",
+        "Went into \"Coffee, roasted\"",
+        "Settled on 0901.21.00",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "1801.00.00",
+      "reasoning": "Roasted coffee beans fall in heading 0901 (coffee, whether or not roasted or decaffeinated), and under \"Coffee, roasted\" the choice turns on decaffeination. The goods were described as plain roasted coffee beans, so they are taken as not decaffeinated, giving 0901.21.00.",
+      "assumed": [
+        "Decaffeination status was not given and could not be looked up. Taken as not decaffeinated, since plain roasted coffee is the usual case. If the beans were decaffeinated, the line would be 0901.22.00 instead (row 2856). Retail-pack size, arabica/robusta and organic status were not given either; they only sub-split the statistical reporting and do not change the line."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 12.2
+    },
+    {
+      "product": "a cotton t-shirt",
+      "code": "6109.10.00",
+      "set": "development",
+      "got": "6109.10.00",
+      "path": [
+        "T-shirts, singlets, tank tops and similar garments, knitted or crocheted",
+        "Of cotton"
+      ],
+      "asked": [],
+      "toolCalls": 3,
+      "modelCalls": 5,
+      "inputTokens": 14213,
+      "outputTokens": 2129,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"cotton knit t-shirts, singlets and other vests\"",
+        "Opened heading 6109",
+        "Settled on 6109.10.00",
+        "Worked out the duty at 16.5%"
+      ],
+      "error": null,
+      "searched": "5208.13.00",
+      "reasoning": "A cotton t-shirt is a knitted or crocheted garment of cotton covering the upper body, which heading 6109 names as T-shirts. Within 6109 the split is by material, and the cotton option 6109.10.00 covers it. The men's, women's and styling details in its statistical rows only subdivide the same line, so the sex of the wearer does not change the tariff line.",
+      "assumed": [
+        "Taken from the description alone: the t-shirt is knitted (as t-shirts almost always are, not woven), is 100% or predominantly cotton, and has no drawstring or ribbed bottom closure (Chapter 61 note 5). Whether it is for men, women or children was not given; heading 6109 does not turn on that, but if it were a baby's t-shirt the goods would instead fall under heading 6111 (6111.20)."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 12.4
+    },
+    {
+      "product": "a leather handbag worth about 200 dollars",
+      "code": "4202.21.90",
+      "set": "development",
+      "got": "4202.21.90",
+      "path": [
+        "Trunks, suitcases, vanity cases, attache cases, briefcases, school satchels, spectacle cases, binocular cases, camera cases, musical instrument cases, gun cases, holsters and similar containers; traveling bags, insulated food or beverage bags, toiletry bags, knapsacks and backpacks, handbags, shopping bags, wallets, purses, map cases, cigarette cases, tobacco pouches, tool bags, sports bags, bottle cases, jewelry boxes, powder cases, cutlery cases and similar containers, of leather or of composition leather, of sheeting of plastics, of textile materials, of vulcanized fiber or of paperboard, or wholly or mainly covered with such materials or with paper",
+        "Handbags, whether or not with shoulder strap, including those without handle",
+        "With outer surface of leather or of composition leather",
+        "Other",
+        "Valued over $20 each"
+      ],
+      "asked": [],
+      "toolCalls": 6,
+      "modelCalls": 8,
+      "inputTokens": 34070,
+      "outputTokens": 2452,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"handbag with outer surface of leather\"",
+        "Opened heading 4202",
+        "Went into \"Handbags, whether or not with shoulder strap, including those without handle\"",
+        "Went into \"With outer surface of leather or of composition leather\"",
+        "Went into \"Other\"",
+        "Settled on 4202.21.90",
+        "Worked out the duty at 9%"
+      ],
+      "error": null,
+      "searched": "4202.21.90",
+      "reasoning": "A handbag is named in heading 4202, and its outer surface of leather places it in subheading 4202.21, handbags with an outer surface of leather or composition leather. It is not reptile leather, so the reptile line 4202.21.30 is closed, and the \"Other\" split is by value per bag.",
+      "assumed": [
+        "Value per bag was not given. Taken as over $20 each, which is the usual price for a leather handbag. If the bag is valued not over $20 each, the line would be 4202.21.60 (Valued not over $20 each). The reptile-leather line 4202.21.30 was ruled out because nothing says the leather is reptile. Leather was taken to be the outer surface, which the description supports."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 15.3
+    },
+    {
+      "product": "sunglasses",
+      "code": "9004.10.00",
+      "set": "development",
+      "got": "9004.10.00",
+      "path": [
+        "Spectacles, goggles and the like, corrective, protective or other",
+        "Sunglasses"
+      ],
+      "asked": [],
+      "toolCalls": 3,
+      "modelCalls": 5,
+      "inputTokens": 14008,
+      "outputTokens": 1434,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"sunglasses spectacles goggles corrective or protective eyewear\"",
+        "Opened heading 9004",
+        "Settled on 9004.10.00",
+        "Worked out the duty at 2%"
+      ],
+      "error": null,
+      "searched": "9004.10.00",
+      "reasoning": "The goods are sunglasses, and heading 9004 covers spectacles, goggles and the like, corrective, protective or other. Within that heading, 9004.10.00 is named \"Sunglasses\", which is a closer match than the residual 9004.90.00 \"Other\", so the sunglasses line applies.",
+      "assumed": [
+        "Only the word \"sunglasses\" was given, with no material, frame details or wearer. Taken as ordinary sunglasses rather than corrective, safety or protective eyewear. Had the goods been safety glasses or goggles, 9004.90.00 would apply instead."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 8.9
+    },
+    {
+      "product": "a ceramic coffee mug",
+      "code": "6912.00.44",
+      "set": "development",
+      "got": "6912.00.44",
+      "path": [
+        "Ceramic tableware, kitchenware, other household articles and toilet articles, other than of porcelain or china",
+        "Tableware and kitchenware",
+        "Other",
+        "Other",
+        "Other",
+        "Mugs and other steins"
+      ],
+      "asked": [],
+      "toolCalls": 7,
+      "modelCalls": 9,
+      "inputTokens": 47637,
+      "outputTokens": 3176,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"ceramic coffee mug, tableware of porcelain or china, drinking vessel\"",
+        "Opened heading 6912",
+        "Went into \"Tableware and kitchenware\"",
+        "Went into \"Other\"",
+        "Went into \"Other\"",
+        "Went into \"Other\"",
+        "Settled on 6912.00.44",
+        "Worked out the duty at 10%"
+      ],
+      "error": null,
+      "searched": "6912.00.44",
+      "reasoning": "A ceramic coffee mug is household tableware for drinking, so it falls under heading 6912 (ceramic tableware and kitchenware other than porcelain or china) and the tableware branch, not the sibling \"Other\" line. It is a single mug, not sold as part of a specified pattern set under Chapter 69 note 6, and within the \"Other\" branch the named line \"Mugs and other steins\" (6912.00.44) describes it more specifically than the residual \"Other\" (6912.00.48).",
+      "assumed": [
+        "(1) Material: you said \"ceramic\", not porcelain or china, so I took it as non-porcelain (earthenware or stoneware). If it is porcelain or china, heading 6911 applies instead and the line would be 6911.10 (its \"Mugs and other steins\" line, 6911.10.45). (2) Use: taken as household ware, not hotel or restaurant ware. Hotel or restaurant ware would go to 6912.00.20 at 28%. (3) Not sold as a specified set: taken as a single mug, not part of a pattern set under Chapter 69 note 6. (4) Not the special reddish-brown earthenware or stoneware of 6912.00.10, which a plain coffee mug is not."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 18.7
+    },
+    {
+      "product": "a portable phone charger power bank",
+      "code": "8507.60.00",
+      "set": "development",
+      "got": "8507.60.00",
+      "path": [
+        "Electric storage batteries, including separators therefor, whether or not rectangular (including square); parts thereof",
+        "Lithium-ion batteries"
+      ],
+      "asked": [],
+      "toolCalls": 3,
+      "modelCalls": 5,
+      "inputTokens": 14515,
+      "outputTokens": 2565,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"portable rechargeable battery pack for charging mobile phones, electric accumulator\"",
+        "Opened heading 8507",
+        "Settled on 8507.60.00",
+        "Worked out the duty at 3.4%"
+      ],
+      "error": null,
+      "searched": "8513.90.40",
+      "reasoning": "A portable power bank is a rechargeable electric accumulator that stores and supplies energy, so it falls in heading 8507. Chapter 85 note 3 keeps accumulators with ancillary parts such as connectors and circuit protection devices in this heading, so the built-in charging and protection circuitry does not change the heading. Most power banks use lithium-ion cells, which places them on the lithium-ion line 8507.60.00.",
+      "assumed": [
+        "The cell chemistry was not given and could not be looked up. I took lithium-ion, the usual chemistry for power banks. If the cells were nickel-metal hydride, the line would be 8507.50.00; if nickel-cadmium or lead-acid, the lines under 8507.20, 8507.30 or 8507.80 would apply instead."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 13.2
+    },
+    {
+      "product": "cotton bath towels",
+      "code": "6302.60.00",
+      "set": "development",
+      "got": "6302.60.00",
+      "path": [
+        "Bed linen, table linen, toilet linen and kitchen linen",
+        "Toilet linen and kitchen linen, of terry toweling or similar terry fabrics, of cotton"
+      ],
+      "asked": [],
+      "toolCalls": 3,
+      "modelCalls": 5,
+      "inputTokens": 13558,
+      "outputTokens": 1955,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"cotton bath towels terry towelling woven pile fabric\"",
+        "Opened heading 6302",
+        "Settled on 6302.60.00",
+        "Worked out the duty at 9.1%"
+      ],
+      "error": null,
+      "searched": "6213.20.20",
+      "reasoning": "Cotton bath towels are made-up toilet linen of terry toweling of cotton, so heading 6302 (bed, table, toilet and kitchen linen) applies rather than heading 5802, which covers the woven terry fabric by the metre. Within 6302, subheading 6302.60.00 names toilet linen of terry toweling or similar terry fabrics, of cotton, and its statistical rows list towels, so it is the line for bath towels.",
+      "assumed": [],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 11.7
+    },
+    {
+      "product": "a jar of honey",
+      "code": "0409.00.00",
+      "set": "development",
+      "got": "0409.00.00",
+      "path": [
+        "Natural honey"
+      ],
+      "asked": [],
+      "toolCalls": 4,
+      "modelCalls": 5,
+      "inputTokens": 15589,
+      "outputTokens": 1390,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"natural honey\"",
+        "Searched the schedule for \"honey in jars for retail sale\"",
+        "Opened heading 0409",
+        "Settled on 0409.00.00",
+        "The rate is 1.9¢/kg, which needs more than the value"
+      ],
+      "error": null,
+      "searched": "0409.00.00",
+      "reasoning": "A jar of honey is natural honey, which heading 0409 names directly. Heading 0409 has one tariff line, 0409.00.00, and the chapter 4 notes do not exclude honey, so GRI 1 settles it. Artificial honey under heading 1702 does not apply because the goods are described as honey, not as an artificial product.",
+      "assumed": [],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 8.9
+    },
+    {
+      "product": "a bag of frozen shrimp",
+      "code": "0306.17.00",
+      "set": "development",
+      "got": "0306.17.00",
+      "path": [
+        "Crustaceans, whether in shell or not, live, fresh, chilled, frozen, dried, salted or in brine; smoked crustaceans, whether in shell or not, whether or not cooked before or during the smoking process; crustaceans, in shell, cooked by steaming or by boiling in water, whether or not chilled, frozen, dried, salted or in brine",
+        "Frozen",
+        "Other shrimps and prawns"
+      ],
+      "asked": [],
+      "toolCalls": 4,
+      "modelCalls": 6,
+      "inputTokens": 18594,
+      "outputTokens": 2174,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"frozen shrimp and prawns, crustaceans in shell\"",
+        "Opened heading 0306",
+        "Went into \"Frozen\"",
+        "Settled on 0306.17.00",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "1605.21.10",
+      "reasoning": "The shrimp are whole or otherwise unprepared crustaceans, frozen, so they fall in heading 0306 (frozen crustaceans), not 1605, which covers prepared or preserved goods. Within the frozen options, 0306.16 applies only to cold-water shrimp of the Pandalus or Crangon genera, and the species was not given, so the \"Other shrimps and prawns\" line 0306.17.00 is the one that covers them. The bag is ordinary packing and is classified with the shrimp under GRI 5.",
+      "assumed": [
+        "The species was not given and could not be looked up. I took it as not a cold-water species (not Pandalus or Crangon), so the line is 0306.17.00 \"Other shrimps and prawns\". If the shrimp were cold-water shrimp of the Pandalus or Crangon genera, the line would be 0306.16.00 instead. I also assumed the shrimp are not cooked, since cooked shell-on crustaceans would fall under the cooked-in-shell part of heading 0306 and a prepared product would fall under 1605."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 13.5
+    },
+    {
+      "product": "dry dog food",
+      "code": "2309.10.00",
+      "set": "development",
+      "got": "2309.10.00",
+      "path": [
+        "Preparations of a kind used in animal feeding",
+        "Dog or cat food, put up for retail sale"
+      ],
+      "asked": [],
+      "toolCalls": 3,
+      "modelCalls": 5,
+      "inputTokens": 13721,
+      "outputTokens": 2126,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"dry dog food, prepared feed for dogs put up for retail sale\"",
+        "Opened heading 2309",
+        "Settled on 2309.10.00",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "2309.10.00",
+      "reasoning": "Dry dog food is a prepared feed for animals, so it falls in heading 2309 (preparations of a kind used in animal feeding), and it is specifically dog food, which subheading 2309.10 names. Dog food put up for retail sale is a named line (2309.10.00), so it is more specific than \"Other\" under 2309.90, which covers mixed feeds and other feeds.",
+      "assumed": [
+        "The goods were not described as packed for retail sale. I took them to be dog food in consumer packaging (for example, bags sold to pet owners). If they were bulk feed for kennels or commercial feeders, not put up for retail sale, the choice would move to 2309.90 (Other)."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 11.9
+    },
+    {
+      "product": "a bottle of champagne",
+      "code": "2204.10.00",
+      "set": "development",
+      "got": "2204.10.00",
+      "path": [
+        "Wine of fresh grapes, including fortified wines; grape must other than that of heading 2009",
+        "Sparkling wine"
+      ],
+      "asked": [],
+      "toolCalls": 3,
+      "modelCalls": 5,
+      "inputTokens": 13094,
+      "outputTokens": 2444,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"sparkling wine of fresh grapes, champagne\"",
+        "Opened heading 2204",
+        "Settled on 2204.10.00",
+        "The rate is 19.8¢/liter, which needs more than the value"
+      ],
+      "error": null,
+      "searched": "2204.10.00",
+      "reasoning": "Champagne is a sparkling wine of fresh grapes, and heading 2204 names sparkling wine at subheading 2204.10. Chapter 22 subheading note 1 defines sparkling wine as wine that has an excess pressure of at least 3 bars at 20°C in closed containers, which champagne meets. Its statistical rows split by value per liter and organic status, but the tariff line is 2204.10.00 for all sparkling wine.",
+      "assumed": [
+        "The goods were taken to be genuine sparkling wine from grapes, as champagne is, with the excess pressure note met. Their value per liter and whether they are certified organic were not given. Those facts only choose the statistical row under 2204.10.00, not the tariff line. Had the goods been still wine rather than sparkling, they would fall under 2204.21 or 2204.29 instead."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 12.9
+    },
+    {
+      "product": "LED light bulbs",
+      "code": "8539.52.00",
+      "set": "development",
+      "got": "8539.52.00",
+      "path": [
+        "Electrical filament or discharge lamps, including sealed beam lamp units and ultraviolet or infrared lamps; arc lamps; light-emitting diode (LED) light sources; parts thereof",
+        "Light-emitting diode (LED) light sources",
+        "Light-emitting diode (LED) lamps"
+      ],
+      "asked": [],
+      "toolCalls": 4,
+      "modelCalls": 6,
+      "inputTokens": 21428,
+      "outputTokens": 1794,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"light-emitting diode lamps electric light bulbs\"",
+        "Opened heading 8539",
+        "Went into \"Light-emitting diode (LED) light sources\"",
+        "Settled on 8539.52.00",
+        "Worked out the duty at 2%"
+      ],
+      "error": null,
+      "searched": "8539.52.00",
+      "reasoning": "LED light bulbs are electric light sources built from LEDs, so they fall in heading 8539, which names LED light sources. Under Chapter 85 Note 11(b), an LED lamp is distinguished from an LED module by having a cap designed for easy installation and replacement in a luminaire; a bulb has that base, so it is an LED lamp and not a module, which goes to 8539.51.",
+      "assumed": [
+        "Taken from the words \"light bulbs\" alone: the goods have a screw or bayonet cap for installation in a fixture, as ordinary bulbs do. I did not confirm this with the product. If the goods had no cap and were sold only for building into a luminaire, they would be LED modules under 8539.51.00 (rate Free) instead."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 12.4
+    },
+    {
+      "product": "solar panels for a roof",
+      "code": "8541.43.00",
+      "set": "development",
+      "got": "8541.43.00",
+      "path": [
+        "Semiconductor devices (for example, diodes, transistors, semiconductor-based transducers); photosensitive semiconductor devices, including photovoltaic cells whether or not assembled in modules or made up into panels; light-emitting diodes (LED), whether or not assembled with other light-emitting diodes (LED); mounted piezo-electric crystals; parts thereof",
+        "Photosensitive semiconductor devices, including photovoltaic cells whether or not assembled in modules or made up into panels; light-emitting diodes (LED)",
+        "Photovoltaic cells assembled in modules or made up into panels"
+      ],
+      "asked": [],
+      "toolCalls": 4,
+      "modelCalls": 6,
+      "inputTokens": 22257,
+      "outputTokens": 2500,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"photovoltaic solar panels modules for roof\"",
+        "Opened heading 8541",
+        "Went into \"Photosensitive semiconductor devices, including photovoltaic cells whether or not assembled in modules or made up into panels; light-emitting diodes (LED)\"",
+        "Settled on 8541.43.00",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "6306.22.90",
+      "reasoning": "Solar panels for a roof are photovoltaic cells made up into panels, which heading 8541 covers by name (\"photovoltaic cells whether or not assembled in modules or made up into panels\"). Within the heading, subheading 8541.43.00 is the line for photovoltaic cells assembled in modules or made up into panels, so it is chosen over 8541.42 (cells not assembled into modules) and 8541.90 (parts, such as frames only).",
+      "assumed": [
+        "The goods were described only as solar panels for a roof. I took them to be complete photovoltaic modules, not loose cells and not just frames or parts. The type of cell (for example crystalline silicon or thin film) was not given. The line 8541.43.00 covers modules of any cell type, so this does not change the choice. If the goods were loose cells not yet assembled into a module, the answer would be 8541.42.00. If they were only frames or other parts, it would be 8541.90.00."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 13.7
+    },
+    {
+      "product": "a microwave oven",
+      "code": "8516.50.00",
+      "set": "development",
+      "got": "8516.50.00",
+      "path": [
+        "Electric instantaneous or storage water heaters and immersion heaters; electric space heating apparatus and soil heating apparatus; electrothermic hairdressing apparatus (for example, hair dryers, hair curlers, curling tong heaters) and hand dryers; electric flatirons; other electrothermic appliances of a kind used for domestic purposes; electric heating resistors, other than those of heading 8545; parts thereof",
+        "Microwave ovens"
+      ],
+      "asked": [],
+      "toolCalls": 3,
+      "modelCalls": 5,
+      "inputTokens": 15142,
+      "outputTokens": 2179,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"microwave oven electric domestic cooking appliance\"",
+        "Opened heading 8516",
+        "Settled on 8516.50.00",
+        "Worked out the duty at 2%"
+      ],
+      "error": null,
+      "searched": "8514.90.40",
+      "reasoning": "A microwave oven is a microwave oven of heading 8516, the heading for electrothermic appliances of a kind used for domestic purposes, and 8516.50.00 names \"Microwave ovens\" directly. Heading 8514 (industrial or laboratory ovens) is closed because the goods are a domestic appliance, not industrial or laboratory equipment.",
+      "assumed": [
+        "The goods were described only as a microwave oven, with no statement of use. I took it to be a domestic (household) appliance. If it were an industrial or laboratory microwave oven, it would fall under heading 8514 (for example 8514.20, microwave ovens for making hot drinks or cooking or heating food), not 8516.50.00."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 11.6
+    },
+    {
+      "product": "a hair dryer",
+      "code": "8516.31.00",
+      "set": "development",
+      "got": "8516.31.00",
+      "path": [
+        "Electric instantaneous or storage water heaters and immersion heaters; electric space heating apparatus and soil heating apparatus; electrothermic hairdressing apparatus (for example, hair dryers, hair curlers, curling tong heaters) and hand dryers; electric flatirons; other electrothermic appliances of a kind used for domestic purposes; electric heating resistors, other than those of heading 8545; parts thereof",
+        "Electrothermic hairdressing or hand-drying apparatus",
+        "Hair dryers"
+      ],
+      "asked": [],
+      "toolCalls": 4,
+      "modelCalls": 6,
+      "inputTokens": 19921,
+      "outputTokens": 1801,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"electric hair dryer\"",
+        "Opened heading 8516",
+        "Went into \"Electrothermic hairdressing or hand-drying apparatus\"",
+        "Settled on 8516.31.00",
+        "Worked out the duty at 3.9%"
+      ],
+      "error": null,
+      "searched": "8510.30.00",
+      "reasoning": "A hair dryer is an electrothermic hairdressing apparatus, which heading 8516 names expressly (\"hair dryers\"). Within the heading it falls under electrothermic hairdressing or hand-drying apparatus, and the line 8516.31.00 is for hair dryers itself, ahead of the curler and hand-dryer lines. Heading 8510 (hair clippers, shavers) does not fit, since a hair dryer is a heater rather than a hair-removing appliance, and Chapter 85 note 4 excludes electrothermic appliances from heading 8509.",
+      "assumed": [],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 10.2
+    },
+    {
+      "product": "a soccer ball",
+      "code": "9506.62.40",
+      "set": "development",
+      "got": "9506.62.40",
+      "path": [
+        "Articles and equipment for general physical exercise, gymnastics, athletics, other sports (including table-tennis) or outdoor games, not specified or included elsewhere in this chapter; swimming pools and wading pools; parts and accessories thereof",
+        "Balls, other than golf balls and table-tennis balls",
+        "Inflatable balls",
+        "Footballs and soccer balls"
+      ],
+      "asked": [],
+      "toolCalls": 5,
+      "modelCalls": 7,
+      "inputTokens": 29486,
+      "outputTokens": 2362,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"soccer ball, inflatable football for sport\"",
+        "Opened heading 9506",
+        "Went into \"Balls, other than golf balls and table-tennis balls\"",
+        "Went into \"Inflatable balls\"",
+        "Settled on 9506.62.40",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "9506.62.40",
+      "reasoning": "A soccer ball is a sports ball, so it falls in heading 9506, which covers sports equipment and is not picked up by any Chapter 95 exclusion in note 1. Within 9506 it is a ball other than golf or table-tennis balls, and it is inflatable, so it goes under 9506.62 (inflatable balls). The line \"Footballs and soccer balls\" (9506.62.40) names the goods directly, and its statistical rows name soccer balls, so it beats the \"Other\" line for basketballs and volleyballs.",
+      "assumed": [
+        "The ball was taken as inflatable, as soccer balls are by their nature, and as a standard sports ball rather than a toy or a novelty. If it were a non-inflatable hollow ball not over 19 cm in diameter, it would fall under 9506.69 instead."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 14.9
+    },
+    {
+      "product": "a set of golf clubs",
+      "code": "9506.31.00",
+      "set": "development",
+      "got": "9506.31.00",
+      "path": [
+        "Articles and equipment for general physical exercise, gymnastics, athletics, other sports (including table-tennis) or outdoor games, not specified or included elsewhere in this chapter; swimming pools and wading pools; parts and accessories thereof",
+        "Golf clubs and other golf equipment; parts and accessories thereof",
+        "Golf clubs, complete"
+      ],
+      "asked": [],
+      "toolCalls": 4,
+      "modelCalls": 6,
+      "inputTokens": 21648,
+      "outputTokens": 1451,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"golf clubs, set of golf clubs for play\"",
+        "Opened heading 9506",
+        "Went into \"Golf clubs and other golf equipment; parts and accessories thereof\"",
+        "Settled on 9506.31.00",
+        "Worked out the duty at 4.4%"
+      ],
+      "error": null,
+      "searched": "6403.19.50",
+      "reasoning": "Golf clubs are sports equipment for golf, so they fall in heading 9506, which covers articles for sports and outdoor games. Under the golf subheading, the goods are a set of complete clubs, not separate balls or parts, so the line for golf clubs complete (9506.31.00) applies.",
+      "assumed": [],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 9.1
+    },
+    {
+      "product": "a nylon backpack",
+      "code": "4202.92.31",
+      "set": "development",
+      "got": "4202.92.31",
+      "path": [
+        "Trunks, suitcases, vanity cases, attache cases, briefcases, school satchels, spectacle cases, binocular cases, camera cases, musical instrument cases, gun cases, holsters and similar containers; traveling bags, insulated food or beverage bags, toiletry bags, knapsacks and backpacks, handbags, shopping bags, wallets, purses, map cases, cigarette cases, tobacco pouches, tool bags, sports bags, bottle cases, jewelry boxes, powder cases, cutlery cases and similar containers, of leather or of composition leather, of sheeting of plastics, of textile materials, of vulcanized fiber or of paperboard, or wholly or mainly covered with such materials or with paper",
+        "Other",
+        "With outer surface of sheeting of plastics or of textile materials",
+        "Travel, sports and similar bags",
+        "With outer surface of textile materials",
+        "Of man-made fibers"
+      ],
+      "asked": [],
+      "toolCalls": 7,
+      "modelCalls": 9,
+      "inputTokens": 44359,
+      "outputTokens": 2403,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"backpack with outer surface of textile material nylon\"",
+        "Opened heading 4202",
+        "Went into \"Other\"",
+        "Went into \"With outer surface of sheeting of plastics or of textile materials\"",
+        "Went into \"Travel, sports and similar bags\"",
+        "Went into \"With outer surface of textile materials\"",
+        "Settled on 4202.92.31",
+        "Worked out the duty at 17.6%"
+      ],
+      "error": null,
+      "searched": "4202.92.31",
+      "reasoning": "A backpack is a knapsack or backpack under heading 4202, which covers containers with an outer surface of textile material. Chapter 42 additional U.S. note 1 includes backpacks in \"travel, sports and similar bags\", and the nylon outer surface is a man-made fibre textile, so the line is 4202.92.31 \"Of man-made fibers\", whose statistical rows name backpacks.",
+      "assumed": [
+        "Taken from the description alone: the nylon forms the outer surface, the fabric is not of pile or tufted construction, and the bag is not a plastic-sheeting bag with handles under Chapter 42 note 3(a). Had the outer surface been of vegetable fibre, the line would differ. Had the bag been of plastic sheeting rather than woven nylon, heading 3923 would apply instead."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 14.6
+    },
+    {
+      "product": "lipstick",
+      "code": "3304.10.00",
+      "set": "development",
+      "got": "3304.10.00",
+      "path": [
+        "Beauty or make-up preparations and preparations for the care of the skin (other than medicaments), including sunscreen or sun tan preparations; manicure or pedicure preparations",
+        "Lip make-up preparations"
+      ],
+      "asked": [],
+      "toolCalls": 3,
+      "modelCalls": 5,
+      "inputTokens": 13122,
+      "outputTokens": 1809,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"lipstick make-up preparation for lips\"",
+        "Opened heading 3304",
+        "Settled on 3304.10.00",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "3304.10.00",
+      "reasoning": "Lipstick is a cosmetic make-up preparation for the lips, which heading 3304 covers as beauty or make-up preparations. Within the heading, the line for lip make-up preparations (3304.10.00) describes it exactly, ahead of the eye, manicure and other lines.",
+      "assumed": [],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 9.8
+    },
+    {
+      "product": "a video game console",
+      "code": "9504.50.00",
+      "set": "development",
+      "got": "9504.50.00",
+      "path": [
+        "Video game consoles and machines, table or parlor games, including pinball machines, billiards, special tables for casino games and automatic bowling equipment, amusement machines operated by coins, banknotes, bank cards, tokens or by any other means of payment",
+        "Video game consoles and machines, other than those of subheading 9504.30, and parts and accessories thereof"
+      ],
+      "asked": [],
+      "toolCalls": 3,
+      "modelCalls": 5,
+      "inputTokens": 13957,
+      "outputTokens": 2025,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"video game console for use with a television or display\"",
+        "Opened heading 9504",
+        "Settled on 9504.50.00",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "9504.50.00",
+      "reasoning": "Heading 9504 covers video game consoles and machines. Subheading note 1 to Chapter 95 defines 9504.50 as consoles whose image is reproduced on a television, monitor or other external screen, or machines with a self-contained video screen, and excludes coin, banknote, card or token operated machines, which go to 9504.30. The goods are a video game console, so 9504.50 applies.",
+      "assumed": [
+        "Whether the console is operated by coins, banknotes, bank cards or tokens was not given. Taken as a standard home console, not coin-operated. If it were coin- or card-operated, the line would be 9504.30.00 instead."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 11.4
+    },
+    {
+      "product": "a cotton sweater",
+      "code": "6110.20.20",
+      "set": "development",
+      "got": "6110.20.20",
+      "path": [
+        "Sweaters, pullovers, sweatshirts, waistcoats (vests) and similar articles, knitted or crocheted",
+        "Of cotton",
+        "Other"
+      ],
+      "asked": [],
+      "toolCalls": 4,
+      "modelCalls": 6,
+      "inputTokens": 20425,
+      "outputTokens": 2262,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"cotton sweater, pullover, knitted or crocheted apparel\"",
+        "Opened heading 6110",
+        "Went into \"Of cotton\"",
+        "Settled on 6110.20.20",
+        "Worked out the duty at 16.5%"
+      ],
+      "error": null,
+      "searched": "6006.22.90",
+      "reasoning": "The goods are a knitted cotton sweater. Heading 6110 covers sweaters and pullovers that are knitted or crocheted, and the cotton material puts them under 6110.20. Within that, the flax-content line 6110.20.10 does not apply because no flax was stated, so the \"Other\" line 6110.20.20 covers the goods.",
+      "assumed": [
+        "Wearer not stated: taken as an adult or older child's sweater, not a baby's garment, so heading 6111 was not used. Flax content not stated: taken as under 36% by weight flax, so 6110.20.10 was not used. Had the sweater been for a baby, heading 6111 (6111.20) would apply instead. Had it contained 36% or more flax, 6110.20.10 would apply."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 12.7
+    },
+    {
+      "product": "toothpaste",
+      "code": "3306.10.00",
+      "set": "held-out",
+      "got": "3306.10.00",
+      "path": [
+        "Preparations for oral or dental hygiene, including denture fixative pastes and powders; yarn used to clean between the teeth (dental floss), in individual retail packages",
+        "Dentifrices"
+      ],
+      "asked": [],
+      "toolCalls": 3,
+      "modelCalls": 5,
+      "inputTokens": 13554,
+      "outputTokens": 1707,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"toothpaste oral or dental hygiene preparations\"",
+        "Opened heading 3306",
+        "Settled on 3306.10.00",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "3306.10.00",
+      "reasoning": "Toothpaste is a preparation for oral or dental hygiene, which heading 3306 covers. Within the heading, the named option \"Dentifrices\" (3306.10.00) describes toothpaste directly, so it takes precedence over \"Other\" in 3306.90.00. Section VI note 2 confirms that retail-packed oral hygiene preparations stay in heading 3306.",
+      "assumed": [],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 9.4
+    },
+    {
+      "product": "an electric guitar",
+      "code": "9207.90.00",
+      "set": "held-out",
+      "got": "9207.90.00",
+      "path": [
+        "Musical instruments, the sound of which is produced, or must be amplified, electrically (for example, organs, guitars, accordions)",
+        "Other"
+      ],
+      "asked": [],
+      "toolCalls": 3,
+      "modelCalls": 5,
+      "inputTokens": 13684,
+      "outputTokens": 1977,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"electric guitar, string musical instrument whose sound is produced or must be amplified electrically\"",
+        "Opened heading 9207",
+        "Settled on 9207.90.00",
+        "Worked out the duty at 5%"
+      ],
+      "error": null,
+      "searched": "9202.90.40",
+      "reasoning": "An electric guitar is a string instrument whose sound must be amplified electrically, so heading 9207 applies over the plucked string heading 9202, which covers instruments whose sound is not electrically produced or amplified. Within 9207, the keyboard line does not fit, and 9207.90.00 \"Other\" covers the guitar, with its statistical row naming fretted stringed instruments.",
+      "assumed": [],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 11.3
+    },
+    {
+      "product": "ballpoint pens",
+      "code": "9608.10.00",
+      "set": "held-out",
+      "got": "9608.10.00",
+      "path": [
+        "Ball point pens; felt tipped and other porous-tipped pens and markers; fountain pens, stylograph pens and other pens; duplicating styli; propelling or sliding pencils (for example, mechanical pencils); pen-holders, pencil-holders and similar holders; parts (including caps and clips) of the foregoing articles, other than those of heading 9609",
+        "Ball point pens"
+      ],
+      "asked": [],
+      "toolCalls": 3,
+      "modelCalls": 5,
+      "inputTokens": 13871,
+      "outputTokens": 1688,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"ballpoint pens\"",
+        "Opened heading 9608",
+        "Settled on 9608.10.00",
+        "The rate is 0.8¢ each + 5.4%, which needs more than the value"
+      ],
+      "error": null,
+      "searched": "9608.60.00",
+      "reasoning": "The goods are ballpoint pens, which heading 9608 names as \"Ball point pens\". Within the heading, subheading 9608.10 lists ball point pens directly, so it is the line that covers the goods; the felt-tip, fountain, propelling pencil, set and refill lines do not describe them.",
+      "assumed": [],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": true
+      },
+      "seconds": 10.1
+    },
+    {
+      "product": "raw shelled cashew nuts",
+      "code": "0801.32.00",
+      "set": "held-out",
+      "got": "0801.32.00",
+      "path": [
+        "Coconuts, Brazil nuts and cashew nuts, fresh or dried, whether or not shelled or peeled",
+        "Cashew nuts",
+        "Shelled"
+      ],
+      "asked": [],
+      "toolCalls": 4,
+      "modelCalls": 6,
+      "inputTokens": 16998,
+      "outputTokens": 1409,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"raw shelled cashew nuts\"",
+        "Opened heading 0801",
+        "Went into \"Cashew nuts\"",
+        "Settled on 0801.32.00",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "0801.31.00",
+      "reasoning": "The goods are cashew nuts, which heading 0801 names, and they are out of the shell, so the \"Shelled\" line under cashew nuts applies rather than \"In shell\". Raw means they are not roasted or otherwise processed beyond the shelling, so they remain fresh or dried nuts of this chapter.",
+      "assumed": [],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": true
+      },
+      "seconds": 9.2
+    },
+    {
+      "product": "a tennis racket",
+      "code": "9506.51.20",
+      "facts": "It comes strung.",
+      "set": "held-out",
+      "got": "9506.51.20",
+      "path": [
+        "Articles and equipment for general physical exercise, gymnastics, athletics, other sports (including table-tennis) or outdoor games, not specified or included elsewhere in this chapter; swimming pools and wading pools; parts and accessories thereof",
+        "Tennis, badminton or similar rackets, whether or not strung; parts and accessories thereof",
+        "Lawn-tennis rackets, whether or not strung, and parts and accessories thereof",
+        "Rackets, strung"
+      ],
+      "asked": [],
+      "toolCalls": 5,
+      "modelCalls": 7,
+      "inputTokens": 27615,
+      "outputTokens": 2199,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"tennis racket\"",
+        "Opened heading 9506",
+        "Went into \"Tennis, badminton or similar rackets, whether or not strung; parts and accessories thereof\"",
+        "Went into \"Lawn-tennis rackets, whether or not strung, and parts and accessories thereof\"",
+        "Settled on 9506.51.20",
+        "Worked out the duty at 5.3%"
+      ],
+      "error": null,
+      "searched": "9506.51.20",
+      "reasoning": "A tennis racket is a lawn-tennis racket, which heading 9506 covers as sports equipment for tennis, under the tennis, badminton or similar rackets group and its lawn-tennis subheading 9506.51. Within that subheading the only split is strung or not strung, and the goods were described as a tennis racket with no sign they are unstrung, so the strung line applies.",
+      "assumed": [
+        "Whether the racket is strung. You were not asked and could not be asked in this session, so I took it as strung, the normal state of a tennis racket as sold. If it is imported unstrung, the line is 9506.51.40 (Rackets, not strung) instead."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 13.7
+    },
+    {
+      "product": "a stuffed teddy bear",
+      "code": "9503.00.00",
+      "set": "held-out",
+      "got": "9503.00.00",
+      "path": [
+        "Tricycles, scooters, pedal cars and similar wheeled toys; dollsʼ carriages; dolls, other toys; reduced-scale (“scaleˮ) models and similar recreational models, working or not; puzzles of all kinds; parts and accessories thereof"
+      ],
+      "asked": [],
+      "toolCalls": 3,
+      "modelCalls": 5,
+      "inputTokens": 14088,
+      "outputTokens": 1696,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"stuffed toy animal teddy bear\"",
+        "Opened heading 9503",
+        "Settled on 9503.00.00",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "6307.90.75",
+      "reasoning": "A teddy bear is a stuffed toy for children to play with, so it is a toy under heading 9503, which covers \"other toys.\" Chapter 95 Note 5 excludes only pet toys identifiable as intended exclusively for animals, which a teddy bear is not, and Note 1 does not remove it. Heading 9503 has a single tariff line, 9503.00.00, which covers it.",
+      "assumed": [
+        "Taken from the description alone: the bear is an ordinary children's toy and not a pet toy, and I did not establish its exact fill or fabric. Neither changes the heading, since toys of any textile or stuffing fall under 9503 and only pet toys are excluded."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 10.3
+    },
+    {
+      "product": "an electric bicycle",
+      "code": "8711.60.00",
+      "set": "held-out",
+      "got": "8711.60.00",
+      "path": [
+        "Motorcycles (including mopeds) and cycles fitted with an auxiliary motor, with or without side-cars; side-cars",
+        "With electric motor for propulsion"
+      ],
+      "asked": [],
+      "toolCalls": 3,
+      "modelCalls": 5,
+      "inputTokens": 14048,
+      "outputTokens": 2321,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"electric bicycle with electric motor for propulsion, pedal cycle\"",
+        "Opened heading 8711",
+        "Settled on 8711.60.00",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "8712.00.48",
+      "reasoning": "An electric bicycle is a two-wheeled pedal cycle with an electric motor that propels it. Heading 8712 covers bicycles that are not motorized, so it is excluded. Heading 8711 covers cycles fitted with an auxiliary motor, and its subheading 8711.60.00 names cycles with an electric motor for propulsion, which is the line for these goods.",
+      "assumed": [
+        "You gave only the description \"electric bicycle\", so I did not know the motor's output. The statistical row under 8711.60.00 splits by output not exceeding 250 W, but that split is statistical and does not change the tariff line, so the answer is the same at any power. I did not know whether it was a children's bicycle; I took it as an ordinary adult bicycle, which only matters for heading 8712 and is not the line chosen."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 12.6
+    },
+    {
+      "product": "a folding umbrella",
+      "code": "6601.91.00",
+      "facts": "The shaft telescopes.",
+      "set": "held-out",
+      "got": "6601.99.00",
+      "path": [
+        "Umbrellas and sun umbrellas (including walking-stick umbrellas, garden umbrellas and similar umbrellas)",
+        "Other",
+        "Other"
+      ],
+      "asked": [],
+      "toolCalls": 4,
+      "modelCalls": 6,
+      "inputTokens": 18597,
+      "outputTokens": 2439,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"folding umbrella\"",
+        "Opened heading 6601",
+        "Went into \"Other\"",
+        "Settled on 6601.99.00",
+        "Worked out the duty at 8.2%"
+      ],
+      "error": null,
+      "searched": "6601.91.00",
+      "reasoning": "An umbrella is classified in heading 6601 (umbrellas and sun umbrellas). It is not a garden or similar umbrella, so the 6601.10 line is closed, and within \"Other\" the choice turns on the shaft: a folding umbrella with a fixed shaft is not \"having a telescopic shaft,\" so it falls to 6601.99.00, \"Other.\" Chapter 66 Note 1 does not exclude it (it is not a measure walking-stick or toy).",
+      "assumed": [
+        "Whether the folding umbrella has a telescopic shaft was not stated and could not be confirmed. I took it as a fixed, non-telescoping shaft with folding ribs, which leads to 6601.99.00 (8.2%). If the shaft telescopes, the line would be 6601.91.00 (Free)."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": false,
+        "subheading": false,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 14.7
+    },
+    {
+      "product": "paperback novels",
+      "code": "4901.99.00",
+      "set": "held-out",
+      "got": "4901.99.00",
+      "path": [
+        "Printed books, brochures, leaflets and similar printed matter, whether or not in single sheets",
+        "Other",
+        "Other"
+      ],
+      "asked": [],
+      "toolCalls": 4,
+      "modelCalls": 6,
+      "inputTokens": 18649,
+      "outputTokens": 1766,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"paperback novels printed books\"",
+        "Opened heading 4901",
+        "Went into \"Other\"",
+        "Settled on 4901.99.00",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "4901.99.00",
+      "reasoning": "Paperback novels are printed books bound in paper covers, so they fall in heading 4901, which covers printed books in volume form. They are not single sheets (4901.10) and not dictionaries or encyclopedias (4901.91), so the residual line 4901.99.00 \"Other\" applies.",
+      "assumed": [],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 10.5
+    },
+    {
+      "product": "a deck of playing cards",
+      "code": "9504.40.00",
+      "set": "held-out",
+      "got": "9504.40.00",
+      "path": [
+        "Video game consoles and machines, table or parlor games, including pinball machines, billiards, special tables for casino games and automatic bowling equipment, amusement machines operated by coins, banknotes, bank cards, tokens or by any other means of payment",
+        "Playing cards"
+      ],
+      "asked": [],
+      "toolCalls": 3,
+      "modelCalls": 5,
+      "inputTokens": 14730,
+      "outputTokens": 1777,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"playing cards\"",
+        "Opened heading 9504",
+        "Settled on 9504.40.00",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "9504.90.60",
+      "reasoning": "Playing cards are named directly in subheading 9504.40.00 (\"Playing cards\") under heading 9504, which covers table and parlor games. No other heading names playing cards, and Chapter 95 notes do not exclude them, so GRI 1 settles the classification.",
+      "assumed": [],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": true
+      },
+      "seconds": 9.6
+    },
+    {
+      "product": "scented candles",
+      "code": "3406.00.00",
+      "set": "held-out",
+      "got": "3406.00.00",
+      "path": [
+        "Candles, tapers and the like"
+      ],
+      "asked": [],
+      "toolCalls": 3,
+      "modelCalls": 5,
+      "inputTokens": 13071,
+      "outputTokens": 1798,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"scented candles\"",
+        "Opened heading 3406",
+        "Settled on 3406.00.00",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "3406.00.00",
+      "reasoning": "Scented candles are candles, which heading 3406 names directly (\"Candles, tapers and the like\"). Their scent does not take them out of the heading, and the Chapter 34 notes on waxes do not apply to finished candles. Heading 3406 has only one tariff line, 3406.00.00, so that line is the answer.",
+      "assumed": [],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 10.1
+    },
+    {
+      "product": "a men's leather belt",
+      "code": "4203.30.00",
+      "set": "held-out",
+      "got": "4203.30.00",
+      "path": [
+        "Articles of apparel and clothing accessories, of leather or of composition leather",
+        "Belts and bandoliers with or without buckles"
+      ],
+      "asked": [],
+      "toolCalls": 3,
+      "modelCalls": 5,
+      "inputTokens": 13976,
+      "outputTokens": 1731,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"men's leather belt, articles of apparel and clothing accessories of leather\"",
+        "Opened heading 4203",
+        "Settled on 4203.30.00",
+        "Worked out the duty at 2.7%"
+      ],
+      "error": null,
+      "searched": "4205.00.05",
+      "reasoning": "A men's leather belt is an article of apparel or clothing accessory of leather, which heading 4203 covers. Chapter 42 note 4 expressly includes belts within heading 4203, and tariff line 4203.30.00 names \"Belts and bandoliers with or without buckles,\" so the belt falls there. The men's sizing does not change the heading, since heading 4203 does not split by wearer's sex.",
+      "assumed": [],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 9.7
+    },
+    {
+      "product": "ground black pepper",
+      "code": "0904.12.00",
+      "set": "held-out",
+      "got": "0904.12.00",
+      "path": [
+        "Pepper of the genus Piper; dried or crushed or ground fruits of the genus Capsicum (peppers) or of the genus Pimenta (e.g., allspice):",
+        "Pepper of the genus Piper",
+        "Crushed or ground"
+      ],
+      "asked": [],
+      "toolCalls": 4,
+      "modelCalls": 6,
+      "inputTokens": 17947,
+      "outputTokens": 1478,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"ground black pepper, pepper of the genus Piper, crushed or ground\"",
+        "Opened heading 0904",
+        "Went into \"Pepper of the genus Piper\"",
+        "Settled on 0904.12.00",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "0904.11.00",
+      "reasoning": "Ground black pepper is pepper of the genus Piper, so it falls in heading 0904, not the Capsicum/Pimenta option. Within 0904.11 and 0904.12, the goods are ground, so the \"Crushed or ground\" line 0904.12.00 applies rather than \"Neither crushed nor ground\".",
+      "assumed": [],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": true
+      },
+      "seconds": 9.8
+    },
+    {
+      "product": "toilet paper",
+      "code": "4818.10.00",
+      "facts": "Household rolls about 10 cm wide.",
+      "set": "held-out",
+      "got": "4818.10.00",
+      "path": [
+        "Toilet paper and similar paper, cellulose wadding or webs of cellulose fibers, of a kind used for household or sanitary purposes, in rolls of a width not exceeding 36 cm, or cut to size or shape; handkerchiefs, cleansing tissues, towels, tablecloths, table napkins, bed sheets and similar household, sanitary or hospital articles, articles of apparel and clothing accessories, of paper pulp, paper, cellulose wadding or webs of cellulose fibers",
+        "Toilet paper"
+      ],
+      "asked": [],
+      "toolCalls": 3,
+      "modelCalls": 5,
+      "inputTokens": 14645,
+      "outputTokens": 1728,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"toilet paper of cellulose wadding, rolls, paper for household or sanitary use\"",
+        "Opened heading 4818",
+        "Settled on 4818.10.00",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "4818.20.00",
+      "reasoning": "Toilet paper is named in heading 4818 as \"Toilet paper and similar paper ... of a kind used for household or sanitary purposes\", and the first subheading of that heading is 4818.10.00, \"Toilet paper\". Nothing else in the heading (towels, handkerchiefs, tablecloths, apparel, other sanitary articles) fits a roll of toilet tissue, so the specific named line is the one.",
+      "assumed": [],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": true
+      },
+      "seconds": 10.2
+    },
+    {
+      "product": "a fishing rod",
+      "code": "9507.10.00",
+      "set": "held-out",
+      "got": "9507.10.00",
+      "path": [
+        "Fishing rods, fish hooks and other line fishing tackle; fish landing nets, butterfly nets and similar nets; decoy \"birds\" (other than those of heading 9208 or 9705) and similar hunting or shooting equipment; parts and accessories thereof",
+        "Fishing rods and parts and accessories thereof"
+      ],
+      "asked": [],
+      "toolCalls": 3,
+      "modelCalls": 5,
+      "inputTokens": 14076,
+      "outputTokens": 1758,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"fishing rod\"",
+        "Opened heading 9507",
+        "Settled on 9507.10.00",
+        "Worked out the duty at 6%"
+      ],
+      "error": null,
+      "searched": "9507.30.60",
+      "reasoning": "A fishing rod is named outright in heading 9507, \"Fishing rods, fish hooks and other line fishing tackle\". Within the heading, subheading 9507.10 covers fishing rods and parts and accessories thereof, and no other option (fish hooks, reels, other tackle) fits a rod, so the line is 9507.10.00.",
+      "assumed": [],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": true
+      },
+      "seconds": 10.9
+    },
+    {
+      "product": "bottled beer",
+      "code": "2203.00.00",
+      "facts": "Made from malt.",
+      "set": "held-out",
+      "got": "2203.00.00",
+      "path": [
+        "Beer made from malt"
+      ],
+      "asked": [],
+      "toolCalls": 3,
+      "modelCalls": 5,
+      "inputTokens": 13083,
+      "outputTokens": 1366,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"beer made from malt, bottled\"",
+        "Opened heading 2203",
+        "Settled on 2203.00.00",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "2202.91.00",
+      "reasoning": "Bottled beer is beer made from malt, which heading 2203 covers directly. Heading 2203 has only one tariff line, 2203.00.00, so no further choice arises. Chapter 22 note 3 confirms that alcoholic beverages such as beer go to headings 2203 to 2206 or 2208, not to the non-alcoholic heading 2202.",
+      "assumed": [],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 8
+    },
+    {
+      "product": "wooden pencils",
+      "code": "9609.10.00",
+      "facts": "Graphite lead in a wooden sheath.",
+      "set": "held-out",
+      "got": "9609.10.00",
+      "path": [
+        "Pencils (other than those pencils of heading 9608), crayons, pencil leads, pastels, drawing charcoals, writing or drawing chalks and tailors' chalks",
+        "Pencils and crayons, with leads encased in a sheath"
+      ],
+      "asked": [],
+      "toolCalls": 3,
+      "modelCalls": 5,
+      "inputTokens": 13568,
+      "outputTokens": 1737,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"wooden pencils\"",
+        "Opened heading 9609",
+        "Settled on 9609.10.00",
+        "The rate is 14¢/gross + 4.3%, which needs more than the value"
+      ],
+      "error": null,
+      "searched": "9609.10.00",
+      "reasoning": "Wooden pencils are pencils, which heading 9609 names, and they are not mechanical or propelling pencils of heading 9608. Within 9609, the ordinary wood-cased pencil has its graphite lead encased in a sheath of wood, which is what 9609.10 describes, so 9609.10.00 is the tariff line; the pencil-lead subheading 9609.20 covers loose leads, not finished pencils.",
+      "assumed": [],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 10.5
+    },
+    {
+      "product": "wireless bluetooth earbuds",
+      "code": "8518.30.20",
+      "set": "held-out",
+      "got": "8518.30.20",
+      "path": [
+        "Microphones and stands therefor; loudspeakers, whether or not mounted in their enclosures; headphones and earphones, whether or not combined with a microphone, and sets consisting of a microphone and one or more loudspeakers; audio-frequency electric amplifiers; electric sound amplifier sets; parts thereof",
+        "Headphones and earphones, whether or not combined with a microphone, and sets consisting of a microphone and one or more loudspeakers",
+        "Other"
+      ],
+      "asked": [],
+      "toolCalls": 4,
+      "modelCalls": 6,
+      "inputTokens": 19488,
+      "outputTokens": 1632,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"wireless bluetooth earbuds headphones earphones\"",
+        "Opened heading 8518",
+        "Went into \"Headphones and earphones, whether or not combined with a microphone, and sets consisting of a microphone and one or more loudspeakers\"",
+        "Settled on 8518.30.20",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "8518.30.10",
+      "reasoning": "Wireless Bluetooth earbuds are earphones worn in the ear, which heading 8518 names as \"headphones and earphones\". Within 8518.30 the only other option is line telephone handsets, which earbuds are not, so the \"Other\" line 8518.30.20 applies.",
+      "assumed": [],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 10
+    },
+    {
+      "product": "green tea bags",
+      "code": "0902.10.90",
+      "facts": "Unflavored, in retail boxes well under 3 kg.",
+      "set": "held-out",
+      "got": "0902.10.90",
+      "path": [
+        "Tea, whether or not flavored",
+        "Green tea (not fermented) in immediate packings of a content not exceeding 3 kg",
+        "Other"
+      ],
+      "asked": [],
+      "toolCalls": 4,
+      "modelCalls": 6,
+      "inputTokens": 18281,
+      "outputTokens": 2090,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"green tea, not fermented, in bags\"",
+        "Opened heading 0902",
+        "Went into \"Green tea (not fermented) in immediate packings of a content not exceeding 3 kg\"",
+        "Settled on 0902.10.90",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "0902.10.90",
+      "reasoning": "Green tea bags are tea that is not fermented, so heading 0902 applies, and within it subheading 0902.10 covers green tea in immediate packings of 3 kg or less, which a tea bag is. Under 0902.10 the choice turns on whether the tea is flavored, and the description does not say, so the plain-tea line 0902.10.90 \"Other\" was taken.",
+      "assumed": [
+        "Whether the green tea is flavored was not given and could not be looked up. Taken as unflavored, so 0902.10.90 Other (rate Free). If the tea is flavored, the line would be 0902.10.10 Flavored (rate 6.4%)."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 12.1
+    },
+    {
+      "product": "extra virgin olive oil",
+      "code": "1509.20.20",
+      "facts": "In 500 ml glass bottles, each well under 18 kg with the bottle.",
+      "set": "held-out",
+      "got": "1509.20.90",
+      "path": [
+        "Olive oil and its fractions, whether or not refined, but not chemically modified",
+        "Extra virgin olive oil",
+        "Other"
+      ],
+      "asked": [],
+      "toolCalls": 4,
+      "modelCalls": 6,
+      "inputTokens": 18900,
+      "outputTokens": 2516,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"olive oil extra virgin obtained from olives\"",
+        "Opened heading 1509",
+        "Went into \"Extra virgin olive oil\"",
+        "Settled on 1509.20.90",
+        "The rate is 3.4¢/kg, which needs more than the value"
+      ],
+      "error": null,
+      "searched": "1509.20.20",
+      "reasoning": "Extra virgin olive oil is named in subheading 1509.20 of heading 1509, which covers olive oil and its fractions, not chemically modified. Chapter 15 note 2 keeps oils obtained by solvent extraction out of this heading, and the goods are not stated to be solvent-extracted, so heading 1509 applies. Within 1509.20, the split is by weighing with the immediate container under 18 kg, which I was not told.",
+      "assumed": [
+        "Immediate container size was not given and could not be looked up. I took 1509.20.90 (\"Other\", not weighing under 18 kg with the container). If the goods are in immediate containers weighing under 18 kg, the line is 1509.20.20 instead (5¢/kg on contents and container, against 3.4¢/kg here). The organic certification statistical row was also not known and does not change the line."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": false,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 14.3
+    },
+    {
+      "product": "an acoustic guitar",
+      "code": "9202.90.40",
+      "facts": "Worth about 800 dollars each without the case.",
+      "set": "held-out",
+      "got": "9202.90.40",
+      "path": [
+        "Other string musical instruments (for example, guitars, violins, harps)",
+        "Other",
+        "Guitars",
+        "Other"
+      ],
+      "asked": [],
+      "toolCalls": 5,
+      "modelCalls": 7,
+      "inputTokens": 24902,
+      "outputTokens": 2296,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"acoustic guitar, plucked string musical instrument\"",
+        "Opened heading 9202",
+        "Went into \"Other\"",
+        "Went into \"Guitars\"",
+        "Settled on 9202.90.40",
+        "Worked out the duty at 8.7%"
+      ],
+      "error": null,
+      "searched": "9202.90.40",
+      "reasoning": "An acoustic guitar is a plucked string instrument, so it falls under heading 9202 (other string musical instruments, which names guitars). It is not electric, so heading 9207 does not apply, and it is not played with a bow, so 9202.10 is out. Within 9202.90 the guitar subheading splits by value, and the tariff line 9202.90.40 (\"Other\", i.e. valued over $100 each excluding the case) is the one most guitars fall in.",
+      "assumed": [
+        "The value per guitar was not given. I took it to be over $100 each, excluding the case, since most acoustic guitars sell above that figure. If the guitar is valued at $100 or less each, excluding the case, the line would be 9202.90.20 instead."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 13.3
+    },
+    {
+      "product": "wine glasses",
+      "code": "7013.28.20",
+      "facts": "Ordinary glass stemware, not lead crystal, not pressed and toughened, not cut or engraved, worth about 2 dollars each.",
+      "set": "held-out",
+      "got": "7013.28.20",
+      "path": [
+        "Glassware of a kind used for table, kitchen, toilet, office, indoor decoration or similar purposes (other than that of heading 7010 or 7018)",
+        "Stemware drinking glasses, other than of glass-ceramics",
+        "Other",
+        "Other",
+        "Valued over $0.30 but not over $3 each"
+      ],
+      "asked": [],
+      "toolCalls": 7,
+      "modelCalls": 9,
+      "inputTokens": 36363,
+      "outputTokens": 3372,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"wine glasses, drinking glasses of glass for table use\"",
+        "Opened heading 7013",
+        "Went into \"Stemware drinking glasses, other than of glass-ceramics\"",
+        "Went into \"Other\"",
+        "Went into \"Other\"",
+        "Went into \"Valued over $3 each\"",
+        "Settled on 7013.28.20",
+        "Worked out the duty at 22.5%"
+      ],
+      "error": null,
+      "searched": "7013.28.10",
+      "reasoning": "Wine glasses are stemware drinking glasses of glass, so they fall in heading 7013 (glassware for table use, not glass-ceramics, and not heading 7010 or 7018). Within it they are stemware, not lead crystal, and in the \"Other\" branch of 7013.28 the value bracket decides the line. The line used is 7013.28.20, the bracket of $0.30 to $3 each, whose statistical row names crystalline or non-lead crystal.",
+      "assumed": [
+        "Nothing was asked, so two facts were not established and were taken in their place. (1) Material: the glass was taken as ordinary non-lead glass, not lead crystal (24% or more lead monoxide). If it were lead crystal, the line would be 7013.22 (stemware of lead crystal), with its own value brackets. (2) Value: the glass was taken as valued over $0.30 but not over $3 each. If each glass were valued not over $0.30, the line would be 7013.28.10 (28.5%). If over $3, the line would be under 7013.28.20's sibling \"Valued over $3 each\", split into cut or engraved (7013.28 with cut/engraved lines) or other. Also, the glasses were taken as plain, not cut or engraved, and not pressed and toughened (7013.28.05)."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 19.6
+    },
+    {
+      "product": "a cast iron skillet",
+      "code": "7323.91.50",
+      "facts": "Bare cast iron, not enameled, not plated with any precious metal.",
+      "set": "held-out",
+      "got": "7323.91.50",
+      "path": [
+        "Table, kitchen or other household articles and parts thereof, of iron or steel; iron or steel wool; pot scourers and scouring or polishing pads, gloves and the like, of iron or steel",
+        "Other",
+        "Of cast iron, not enameled",
+        "Other"
+      ],
+      "asked": [],
+      "toolCalls": 5,
+      "modelCalls": 7,
+      "inputTokens": 25723,
+      "outputTokens": 2409,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"cast iron skillet frying pan cooking utensil\"",
+        "Opened heading 7323",
+        "Went into \"Other\"",
+        "Went into \"Of cast iron, not enameled\"",
+        "Settled on 7323.91.50",
+        "Worked out the duty at 5.3%"
+      ],
+      "error": null,
+      "searched": "7325.99.10",
+      "reasoning": "A cast iron skillet is a kitchen article of cast iron, so it falls in heading 7323 (table, kitchen or other household articles of iron or steel), not the general cast articles heading 7325. Under Chapter 73 Note 1, cast iron is iron-predominant casting, which the skillet is. Within 7323, it is not enameled and not plated with precious metal, so it goes to 7323.91.50 \"Other\" rather than 7323.91.10.",
+      "assumed": [
+        "The skillet was not described as enameled or precious-metal plated. I took it as plain, uncoated cast iron. If it were enameled, the line would be 7323.92.00 (Free). Precious-metal plating would lead to 7323.91.10 (Free). Neither is typical for a plain cast iron skillet."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 14.2
+    },
+    {
+      "product": "a basketball",
+      "code": "9506.62.80",
+      "facts": "Inflatable.",
+      "set": "held-out",
+      "got": "9506.62.80",
+      "path": [
+        "Articles and equipment for general physical exercise, gymnastics, athletics, other sports (including table-tennis) or outdoor games, not specified or included elsewhere in this chapter; swimming pools and wading pools; parts and accessories thereof",
+        "Balls, other than golf balls and table-tennis balls",
+        "Inflatable balls",
+        "Other"
+      ],
+      "asked": [],
+      "toolCalls": 6,
+      "modelCalls": 7,
+      "inputTokens": 29671,
+      "outputTokens": 1752,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"basketball ball for sport game\"",
+        "Searched the schedule for \"inflatable balls for games, articles and equipment for general physical exercise\"",
+        "Opened heading 9506",
+        "Went into \"Balls, other than golf balls and table-tennis balls\"",
+        "Went into \"Inflatable balls\"",
+        "Settled on 9506.62.80",
+        "Worked out the duty at 4.8%"
+      ],
+      "error": null,
+      "searched": "9506.69.40",
+      "reasoning": "A basketball is a ball for a sport, so it falls under heading 9506 (sporting equipment), and within it under balls other than golf and table-tennis balls. A basketball is inflatable, so the inflatable balls line applies. Its statistical rows name \"Basketballs\" under 9506.62.80 \"Other\", and the football/soccer line (9506.62.40) is closed to it, so 9506.62.80 is the line.",
+      "assumed": [
+        "I took the basketball as a standard inflatable ball, as the goods are described. No material or other fact was needed to reach this line."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": true
+      },
+      "seconds": 11
+    },
+    {
+      "product": "AQ3366-601",
+      "code": "6403.91.60",
+      "why": "model number only; a chapter note limits what counts as sports footwear",
+      "set": "hard",
+      "got": "6403.91.60",
+      "path": [
+        "Footwear with outer soles of rubber, plastics, leather or composition leather and uppers of leather",
+        "Other footwear",
+        "Covering the ankle",
+        "Other",
+        "Other",
+        "For men, youths and boys"
+      ],
+      "asked": [],
+      "toolCalls": 9,
+      "modelCalls": 11,
+      "inputTokens": 56975,
+      "outputTokens": 3919,
+      "steps": [
+        "Read the shipment",
+        "Looked up \"AQ3366-601\" on the web",
+        "Searched the schedule for \"footwear with outer soles of rubber or plastics and uppers of leather, high-top sneakers\"",
+        "Opened heading 6403",
+        "Went into \"Sports footwear\"",
+        "Went into \"Other footwear\"",
+        "Went into \"Covering the ankle\"",
+        "Went into \"Other\"",
+        "Went into \"Other\"",
+        "Settled on 6403.91.60",
+        "Worked out the duty at 8.5%"
+      ],
+      "error": null,
+      "searched": "8714.92.10",
+      "reasoning": "The product is the Nike Air Force 1 High RT (style AQ3366-601), a high-top basketball-style sneaker with a leather upper and a rubber or plastic outer sole. Heading 6403 covers footwear with leather uppers and rubber, plastic or leather soles. It is not sports footwear under Chapter 64 subheading note 1, since it has no spikes, cleats or similar fittings, so it falls under \"Other footwear\". Being high-top, it covers the ankle (6403.91), and as a basketball-style athletic shoe for men it is 6403.91.60 under Chapter 64 additional U.S. note 2 and the statistical row for tennis and basketball shoes for men.",
+      "assumed": [
+        "Facts I could not confirm and took in their place: (1) Upper material: the product lookup gave leather with low confidence; I took it as leather. If the upper were textile, the heading would be 6404 instead. (2) Sex and size: the lookup said men's, and I took it as men's footwear of American youths' size 11-1/2 or larger (additional U.S. note 1(b)). If the size is smaller, the line would be 6403.91.90 (for other persons, 10%). (3) Construction: I took it as not welt footwear, which is typical of this cupsole model. If it were welt-constructed, the line would be 6403.91.30 (work footwear, 5%)."
+      ],
+      "lookups": [
+        {
+          "query": "AQ3366-601",
+          "found": true,
+          "name": "Riccardo Tisci x NikeLab Air Force 1 High \"Victorious Minotaurs\" (Nike Air Force 1 High RT, style code AQ3366-601)",
+          "brand": "Nike",
+          "what_it_is": "Men's high-top athletic sneaker (basketball-style lifestyle shoe), Nike Air Force 1 High RT, a Riccardo Tisci x NikeLab collaboration",
+          "materials": "Upper: leather (sources describe a Sunblush leather upper). Outsole and midsole materials are not stated in the results.",
+          "made_for": "men",
+          "other_facts": "",
+          "confidence": "low",
+          "sources": [
+            {
+              "title": "Nike Air Force 1 High RT ‘Riccardl Tisci’Victorious AQ3366-601 191885907314| eBay",
+              "url": "https://www.ebay.com/itm/117372777675"
+            },
+            {
+              "title": "Nike Lab Air Force 1 High x Riccardo Tisci Pink 2018 AQ3366-601 Men’s Size 9.5",
+              "url": "https://www.ebay.com/itm/375106284725"
+            },
+            {
+              "title": "Size 9.5 - Riccardo Tisci x NikeLab Air Force 1 High Victorious Minotaurs for sale online",
+              "url": "https://www.ebay.com/p/10039808791"
+            },
+            {
+              "title": "Buy Riccardo Tisci x NikeLab Air Force 1 High 'Victorious Minotaurs' - AQ3366 601",
+              "url": "https://www.goat.com/sneakers/riccardo-tisci-x-nikelab-air-force-1-high-victorious-minotaurs-aq3366-601"
+            }
+          ]
+        }
+      ],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 27.5
+    },
+    {
+      "product": "men's leather high top basketball sneakers",
+      "code": "6403.91.60",
+      "why": "a chapter note limits what counts as sports footwear",
+      "facts": "Leather upper, rubber sole, covers the ankle, no spikes or cleats, not welted.",
+      "set": "hard",
+      "got": "6403.91.60",
+      "path": [
+        "Footwear with outer soles of rubber, plastics, leather or composition leather and uppers of leather",
+        "Other footwear",
+        "Covering the ankle",
+        "Other",
+        "Other",
+        "For men, youths and boys"
+      ],
+      "asked": [],
+      "toolCalls": 7,
+      "modelCalls": 9,
+      "inputTokens": 42496,
+      "outputTokens": 3247,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"men's sports footwear with leather uppers and rubber outer soles, basketball shoes\"",
+        "Opened heading 6403",
+        "Went into \"Other footwear\"",
+        "Went into \"Covering the ankle\"",
+        "Went into \"Other\"",
+        "Went into \"Other\"",
+        "Settled on 6403.91.60",
+        "Worked out the duty at 8.5%"
+      ],
+      "error": null,
+      "searched": "6403.91.60",
+      "reasoning": "The sneakers have leather uppers and rubber or plastic outer soles, so heading 6403 applies. They are not \"sports footwear\" under Chapter 64 subheading note 1, because they have no spikes, cleats or similar fittings and are not one of the listed boots or cycling shoes; they are therefore \"tennis shoes, basketball shoes, gym shoes, training shoes and the like\" under Additional U.S. Note 2 and fall under \"Other footwear\". High tops cover the ankle (6403.91), and the statistical row for men's basketball shoes under 6403.91.60 is the match.",
+      "assumed": [
+        "Two facts were not given and could not be looked up, so I took the schedule's alternative. (1) Construction: I took the shoes not to be welt footwear (Additional U.S. Note 1(a)); if they were welted, 6403.91.30 would apply instead. (2) Sex and size: I took them as men's/youths' footwear (size 11-1/2 American youths' and larger, Additional U.S. Note 1(b)); if they were for other persons, 6403.91.90 would apply instead."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 17.6
+    },
+    {
+      "product": "men's running shoes with mesh uppers",
+      "code": "6404.11.90",
+      "why": "a chapter note defines training shoes and the like; the line depends on value",
+      "facts": "Textile mesh upper with no leather, rubber sole, worth about 60 dollars a pair.",
+      "set": "hard",
+      "got": "6404.11.90",
+      "path": [
+        "Footwear with outer soles of rubber, plastics, leather or composition leather and uppers of textile materials",
+        "Footwear with outer soles of rubber or plastics",
+        "Sports footwear; tennis shoes, basketball shoes, gym shoes, training shoes and the like",
+        "Other",
+        "Valued over $12/pair"
+      ],
+      "asked": [],
+      "toolCalls": 6,
+      "modelCalls": 8,
+      "inputTokens": 35710,
+      "outputTokens": 2544,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"men's running shoes with textile mesh uppers and rubber or plastic outer soles\"",
+        "Opened heading 6404",
+        "Went into \"Footwear with outer soles of rubber or plastics\"",
+        "Went into \"Sports footwear; tennis shoes, basketball shoes, gym shoes, training shoes and the like\"",
+        "Went into \"Other\"",
+        "Settled on 6404.11.90",
+        "Worked out the duty at 20%"
+      ],
+      "error": null,
+      "searched": "6404.11.51",
+      "reasoning": "Textile mesh uppers put the shoes in heading 6404 (footwear with textile uppers), and the rubber or plastic outer sole puts them under 6404.11. Plain running shoes without spikes, cleats or the other features in subheading note 1 are not \"sports footwear\", so U.S. note 2 places them among \"training shoes and the like\". The leather-upper line does not apply, so the choice falls to the value bracket, where the over-$12 line is the one for shoes of this kind.",
+      "assumed": [
+        "(1) Outer sole taken as rubber or plastics; the user did not say, and running shoes are normally made that way. If the sole were leather, the line would move to heading 6404.20. (2) No spikes, sprigs, cleats or other attachments; if they had running spikes they would be sports footwear under subheading note 1, which changes the line. (3) Value taken as over $12 a pair; the user gave no price. A value of $12 or less would lead to one of the lower 6404.11 value lines instead (rate depends on the bracket)."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 15.8
+    },
+    {
+      "product": "rubber rain boots",
+      "code": "6401.92.90",
+      "why": "sits between waterproof footwear and other rubber footwear",
+      "facts": "Molded in one piece from natural rubber, not PVC, waterproof, reach the middle of the calf.",
+      "set": "hard",
+      "got": "6401.99.10",
+      "path": [
+        "Waterproof footwear with outer soles and uppers of rubber or plastics, the uppers of which are neither fixed to the sole nor assembled by stitching, riveting, nailing, screwing, plugging or similar processes",
+        "Other footwear",
+        "Other",
+        "Covering the knee"
+      ],
+      "asked": [],
+      "toolCalls": 9,
+      "modelCalls": 11,
+      "inputTokens": 61368,
+      "outputTokens": 4637,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"rubber rain boots footwear with outer soles and uppers of rubber\"",
+        "Opened heading 6401",
+        "Went into \"Other footwear\"",
+        "Went into \"Covering the ankle but not covering the knee\"",
+        "Went into \"Other\"",
+        "Went into \"Other\"",
+        "Went into \"Other\"",
+        "Went into \"Designed to be worn over, or in lieu of, other footwear as a protection against water, oil, grease or chemicals or cold or inclement weather\"",
+        "Settled on 6401.99.10",
+        "Worked out the duty at 37.5%"
+      ],
+      "error": null,
+      "searched": "6401.99.80",
+      "reasoning": "Rubber rain boots are waterproof footwear with rubber outer soles and uppers, not fixed to the sole by stitching, so heading 6401 applies (GRI 1; Chapter 64 note 3 and U.S. note 3 define the rubber and waterproof terms). The PVC line under 6401.92 is closed because the uppers are rubber, not PVC. The height decides the line: boots covering the knee go to 6401.99.10, and boots that stop at the ankle or mid-calf go to 6401.92.90. Both lines carry the same 37.5% rate.",
+      "assumed": [
+        "Height of the boot was not given and could not be looked up. I took knee-high, the usual form of rubber rain boot, which leads to 6401.99.10 (covering the knee, 37.5%). If the boots stop at the ankle or mid-calf, the line would be 6401.92.90 (Other, covering the ankle but not the knee, 37.5%). Closures were not stated either; if they are designed for use without closures and do not cover the knee, the line would instead be 6401.99.30 (25%)."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": false,
+        "subheading": false,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": true
+      },
+      "seconds": 26
+    },
+    {
+      "product": "a smartwatch",
+      "code": "8517.62.00",
+      "why": "looks like a watch, classified as a communication device; rests on customs rulings",
+      "facts": "Worn on the wrist, connects to a phone by Bluetooth, sends and receives messages and data, also tells the time.",
+      "set": "hard",
+      "got": "8517.69.00",
+      "path": [
+        "Telephone sets, including smartphones and other telephones for cellular networks or for other wireless networks; other apparatus for the transmission or reception of voice, images or other data, including apparatus for communication in a wired or wireless network (such as a local or wide area network), other than transmission or reception apparatus of heading 8443, 8525, 8527 or 8528; parts thereof",
+        "Other apparatus for transmission or reception of voice, images or other data, including apparatus for communication in a wired or wireless network (such as a local or wide area network)",
+        "Other"
+      ],
+      "asked": [],
+      "toolCalls": 4,
+      "modelCalls": 6,
+      "inputTokens": 22350,
+      "outputTokens": 3805,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"smartwatch wireless communication apparatus transmission reception of voice images data\"",
+        "Opened heading 8517",
+        "Went into \"Other apparatus for transmission or reception of voice, images or other data, including apparatus for communication in a wired or wireless network (such as a local or wide area network)\"",
+        "Settled on 8517.69.00",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "9102.91.80",
+      "reasoning": "A smartwatch is a wireless device that transmits and receives voice and data, so it falls in heading 8517 as other apparatus for the transmission or reception of data, not in a watch heading. Within that heading it is not a telephone set (no cellular telephone function assumed) and not a base station, and it is not a modem or switching/routing machine, the only examples named under 8517.62. It therefore goes to 8517.69 \"Other\".",
+      "assumed": [
+        "The product was not described as having cellular connectivity. Taken as not cellular (Wi-Fi or Bluetooth only). If it had cellular service, it would be a telephone for cellular networks under 8517.13 instead. Also assumed the watch is a communication device whose main function is data, so it is classed in 8517 rather than as a watch in 9102; I did not open heading 9102 to compare it in detail."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": false,
+        "subheading": false,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 19.6
+    },
+    {
+      "product": "a frozen pepperoni pizza",
+      "code": "1905.90.90",
+      "why": "a chapter note moves food to another chapter above 20 percent meat",
+      "facts": "Meat is well under 20 percent of the weight.",
+      "set": "hard",
+      "got": "1905.90.90",
+      "path": [
+        "Bread, pastry, cakes, biscuits and other bakers' wares, whether or not containing cocoa; communion wafers, empty capsules of a kind suitable for pharmaceutical use, sealing wafers, rice paper and similar products",
+        "Other",
+        "Other"
+      ],
+      "asked": [],
+      "toolCalls": 5,
+      "modelCalls": 7,
+      "inputTokens": 28123,
+      "outputTokens": 3084,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"frozen pepperoni pizza\"",
+        "Searched the schedule for \"pizza bread pastry cakes baked goods prepared food containing meat\"",
+        "Opened heading 1905",
+        "Went into \"Other\"",
+        "Settled on 1905.90.90",
+        "Worked out the duty at 4.5%"
+      ],
+      "error": null,
+      "searched": "0709.60.20",
+      "reasoning": "A frozen pizza is a bakers' ware of heading 1905, and within 1905.90 the line 1905.90.90 \"Other\" is the one whose statistical rows name pizza, so it beats 1905.90.10, which only lists frozen baked goods generally. The pepperoni is a sausage, so chapter 19 note 1(a) would send the product to chapter 16 if the pepperoni made up more than 20% of its weight.",
+      "assumed": [
+        "Pizza meat content was not given. I took the pepperoni to be 20% by weight or less of the finished pizza, so chapter 19 note 1(a) does not exclude it. If the pepperoni were over 20% by weight, the pizza would fall out of chapter 19 into chapter 16 (sausage preparations) instead of 1905.90.90."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 16.6
+    },
+    {
+      "product": "a kitchen knife set in a wooden block",
+      "code": "8211.10.00",
+      "why": "a set of different articles sold together",
+      "facts": "Several different stainless steel knives sold together as one set with the block.",
+      "set": "hard",
+      "got": "8211.10.00",
+      "path": [
+        "Knives with cutting blades, serrated or not (including pruning knives), other than knives of heading 8208, and blades and other base metal parts thereof",
+        "Sets of assorted articles"
+      ],
+      "asked": [],
+      "toolCalls": 4,
+      "modelCalls": 6,
+      "inputTokens": 19311,
+      "outputTokens": 3382,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"kitchen knife set with cutting blades, in wooden block\"",
+        "Opened heading 8211",
+        "Went into \"Other\"",
+        "Settled on 8211.10.00",
+        "The rate is The rate of duty applicable to that article in the set subject to the highest rate of duty, which needs more than the value"
+      ],
+      "error": null,
+      "searched": "8211.92.90",
+      "reasoning": "The goods are a set of several kitchen knives of assorted types sold together in a wooden block. Heading 8211 covers knives with cutting blades, and 8211.10.00 names \"sets of assorted articles\" directly, so the set is classified as a whole under GRI 3(b) rather than knife by knife. The wooden block is a stand sold with the knives and falls with them under GRI 5. Chapter 82 Note 3 sends sets to 8215 only when they contain heading 8215 articles such as spoons or forks, which this set does not.",
+      "assumed": [
+        "Taken as given, since no answer was available: the set contains only knives of heading 8211 and no heading 8215 articles (spoons, forks) or other items such as scissors or a sharpening steel. If it held a sharpening steel or other non-knife article, the classification could change. The set is also taken as several different knives rather than identical knives in multiples; the choice of 8211.10 does not depend on that."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": true
+      },
+      "seconds": 18.9
+    },
+    {
+      "product": "a maple cutting board",
+      "code": "4419.90.91",
+      "why": "the heading splits by kind of wood",
+      "facts": "Solid maple, which is not bamboo and not a tropical wood.",
+      "set": "hard",
+      "got": "4419.90.91",
+      "path": [
+        "Tableware and kitchenware, of wood",
+        "Other",
+        "Other"
+      ],
+      "asked": [],
+      "toolCalls": 4,
+      "modelCalls": 6,
+      "inputTokens": 19815,
+      "outputTokens": 2000,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"cutting board of wood, kitchenware\"",
+        "Opened heading 4419",
+        "Went into \"Other\"",
+        "Settled on 4419.90.91",
+        "Worked out the duty at 3.2%"
+      ],
+      "error": null,
+      "searched": "4407.93.00",
+      "reasoning": "A maple cutting board is wooden kitchenware, so it falls in heading 4419 (tableware and kitchenware of wood). Maple is a temperate hardwood, not bamboo and not tropical wood, so the \"Other\" subheading 4419.90 applies. Within that, it is not forks or spoons, so the \"Other\" line 4419.90.91 covers it.",
+      "assumed": [
+        "The board is assumed to be solid maple wood, not a maple-veneered or laminated board or a board with other materials. Nothing in the goods description indicated otherwise. Had the board been of bamboo or tropical wood, subheadings 4419.11 or 4419.20 would have applied instead."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 11.5
+    },
+    {
+      "product": "a leather wallet",
+      "code": "4202.31.60",
+      "why": "several headings cover leather goods",
+      "facts": "Cowhide, not reptile leather.",
+      "set": "hard",
+      "got": "4202.31.60",
+      "path": [
+        "Trunks, suitcases, vanity cases, attache cases, briefcases, school satchels, spectacle cases, binocular cases, camera cases, musical instrument cases, gun cases, holsters and similar containers; traveling bags, insulated food or beverage bags, toiletry bags, knapsacks and backpacks, handbags, shopping bags, wallets, purses, map cases, cigarette cases, tobacco pouches, tool bags, sports bags, bottle cases, jewelry boxes, powder cases, cutlery cases and similar containers, of leather or of composition leather, of sheeting of plastics, of textile materials, of vulcanized fiber or of paperboard, or wholly or mainly covered with such materials or with paper",
+        "Articles of a kind normally carried in the pocket or in the handbag",
+        "With outer surface of leather or of composition leather",
+        "Other"
+      ],
+      "asked": [],
+      "toolCalls": 5,
+      "modelCalls": 7,
+      "inputTokens": 26051,
+      "outputTokens": 1926,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"wallet of leather, pocket wallet, purse, card case\"",
+        "Opened heading 4202",
+        "Went into \"Articles of a kind normally carried in the pocket or in the handbag\"",
+        "Went into \"With outer surface of leather or of composition leather\"",
+        "Settled on 4202.31.60",
+        "Worked out the duty at 8%"
+      ],
+      "error": null,
+      "searched": "4202.21.90",
+      "reasoning": "A wallet is named in heading 4202 as a leather container, and it is an article of a kind carried in the pocket, so it falls under the pocket-and-handbag group of 4202. Its outer surface is leather, which places it in 4202.31, and it is not reptile leather as far as the description shows, so it takes the \"Other\" line 4202.31.60.00.",
+      "assumed": [
+        "Whether the leather is reptile leather was not given. I took it as not reptile leather (ordinary leather). If it is reptile leather, the line would be 4202.31.30.00 (Of reptile leather) instead."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": true
+      },
+      "seconds": 11.1
+    },
+    {
+      "product": "Hydro Flask 32 oz Wide Mouth",
+      "code": "9617.00.10",
+      "why": "product name only; a steel bottle that is classified as a vacuum flask by capacity",
+      "set": "hard",
+      "got": "9617.00.10",
+      "path": [
+        "Vacuum flasks and other vacuum vessels, complete; parts thereof other than glass inners",
+        "Vessels",
+        "Having a capacity not exceeding 1 liter"
+      ],
+      "asked": [],
+      "toolCalls": 5,
+      "modelCalls": 7,
+      "inputTokens": 22756,
+      "outputTokens": 2129,
+      "steps": [
+        "Read the shipment",
+        "Looked up \"Hydro Flask 32 oz Wide Mouth\" on the web",
+        "Searched the schedule for \"vacuum-insulated stainless steel drinking bottle with screw lid, vacuum flask\"",
+        "Opened heading 9617",
+        "Went into \"Vessels\"",
+        "Settled on 9617.00.10",
+        "Worked out the duty at 7.2%"
+      ],
+      "error": null,
+      "searched": "9617.00.10",
+      "reasoning": "The goods are a vacuum-insulated stainless steel drinking bottle, which is a vacuum flask or other vacuum vessel, complete with its lid, so it falls under heading 9617 rather than the glass or base-metal closure headings. At 32 fl oz (about 946 ml) its capacity does not exceed 1 liter, which selects 9617.00.10 over the 1–2 liter and over 2 liter lines.",
+      "assumed": [
+        "The product identity came from a web lookup with low confidence, which described it as a vacuum-insulated stainless steel bottle with a wide mouth and screw-on lid. I took that description as correct. I did not confirm the exact construction or capacity with the user. If the bottle were not vacuum-insulated, it would not be a vacuum vessel and the classification would need to be reconsidered."
+      ],
+      "lookups": [
+        {
+          "query": "Hydro Flask 32 oz Wide Mouth",
+          "found": true,
+          "name": "Hydro Flask 32 oz Wide Mouth Bottle",
+          "brand": "Hydro Flask",
+          "what_it_is": "Vacuum-insulated stainless steel drinking bottle with a wide mouth and a screw-on lid, sold in several lid variants (Flex Cap, Hydro Flip, Wide Mouth Straw Lid)",
+          "materials": "",
+          "made_for": "",
+          "other_facts": "",
+          "confidence": "low",
+          "sources": [
+            {
+              "title": "Custom Hydro Flask 32 oz. Wide Mouth With Flex Cap",
+              "url": "https://www.rushordertees.com/catalog/hydro-flask/r-wide-mouth-with-flex-cap-32oz/"
+            },
+            {
+              "title": "Hydro Flask 32 oz Wide Mouth Water Bottle Review",
+              "url": "https://www.packhacker.com/travel-gear/hydro-flask/32-oz-wide-mouth-water-bottle/"
+            },
+            {
+              "title": "Hydro Flask 32oz Wide Mouth Flask , Up to 25% Off — CampSaver",
+              "url": "https://www.campsaver.com/hydro-flask-wide-mouth-32-oz.html"
+            },
+            {
+              "title": "Hydro Flask 32oz Wide Mouth Water Bottle",
+              "url": "https://www.evo.com/products/167434-hydro-flask-32oz-wide-mouth-water-bottle"
+            }
+          ]
+        }
+      ],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 19.2
+    },
+    {
+      "product": "Dyson V15 Detect",
+      "code": "8508.11.00",
+      "why": "product name only",
+      "set": "hard",
+      "got": "8508.11.00",
+      "path": [
+        "Vacuum cleaners; parts thereof",
+        "With self-contained electric motor",
+        "Of a power not exceeding 1,500 W and having a dust bag or other receptacle capacity not exceeding 20 l"
+      ],
+      "asked": [],
+      "toolCalls": 5,
+      "modelCalls": 7,
+      "inputTokens": 24301,
+      "outputTokens": 2024,
+      "steps": [
+        "Read the shipment",
+        "Looked up \"Dyson V15 Detect\" on the web",
+        "Searched the schedule for \"electric vacuum cleaner household floor cleaning cordless stick with rechargeable battery\"",
+        "Opened heading 8508",
+        "Went into \"With self-contained electric motor\"",
+        "Settled on 8508.11.00",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "9031.49.70",
+      "reasoning": "The Dyson V15 Detect is a cordless stick vacuum cleaner with a self-contained electric motor, so it falls under heading 8508 (vacuum cleaners), not 8509, because it is a vacuum cleaner and heading 8509 excludes vacuum cleaners. Under the \"with self-contained electric motor\" group, subheading 8508.11 covers vacuums of 1,500 W or less with a dust receptacle of 20 litres or less; the bagless dust bin is about 0.77 L and the motor is small, so the first tariff line applies.",
+      "assumed": [
+        "The motor power was not stated as a wattage in the product lookup; only about 240 air watts of suction and a 25.2 V battery were given. I took the motor as not exceeding 1,500 W, which is consistent with a battery-powered handheld stick vacuum. If the motor exceeded 1,500 W, the line would instead be 8508.19 (Other)."
+      ],
+      "lookups": [
+        {
+          "query": "Dyson V15 Detect",
+          "found": true,
+          "name": "Dyson V15 Detect (Yellow/Nickel, also listed as Yellow/Iron and Absolute versions)",
+          "brand": "Dyson",
+          "what_it_is": "Cordless stick vacuum cleaner with a handheld conversion option, for household floor cleaning. Includes a powered cleaner head and attachments.",
+          "materials": "Lithium-ion rechargeable battery (removable). Housing and other component materials are not stated in the results.",
+          "made_for": "not applicable",
+          "other_facts": "Cordless and battery-powered (electric motor, about 240 air watts suction; 25.2 V, 3600 mAh lithium-ion battery). Bagless with a dust bin of about 0.77 L (0.2 gal). Weight about 3.1 kg (6.8 lb). Charge time 4.5 hours; maximum run time 60 minutes. Dust bin is bagless, not a mop (not capable of moppin",
+          "confidence": "high",
+          "sources": [
+            {
+              "title": "Dyson V15 Detect Cordless Vacuum with LCD Screen",
+              "url": "https://www.abt.com/Dyson-V15-Detect-Cordless-Vacuum-62641701/p/243963.html"
+            },
+            {
+              "title": "Dyson V15 Detect™ Absolute cordless vacuum",
+              "url": "https://www.dyson.co.uk/vacuum-cleaners/cordless/v15/detect-yellow-nickel"
+            },
+            {
+              "title": "Dyson V15 Detect vacuum (Yellow/Iron)",
+              "url": "https://www.dyson.com/vacuum-cleaners/cordless/v15/detect-yellow"
+            },
+            {
+              "title": "Dyson V15 Detect™ Absolute cordless vacuum + Car cleaning kit",
+              "url": "https://www.dyson.com/vacuum-cleaners/cordless/v15/absolute-car-cleaning-kit"
+            }
+          ]
+        }
+      ],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 17.8
+    },
+    {
+      "product": "an electric toothbrush",
+      "code": "8509.80.50",
+      "why": "sits between brushes and electric appliances",
+      "set": "hard",
+      "got": "8509.80.50",
+      "path": [
+        "Electromechanical domestic appliances, with self-contained electric motor, other than vacuum cleaners of heading 8508; parts thereof",
+        "Other appliances",
+        "Other"
+      ],
+      "asked": [],
+      "toolCalls": 4,
+      "modelCalls": 6,
+      "inputTokens": 21620,
+      "outputTokens": 3037,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"electric toothbrush with self-contained motor\"",
+        "Opened heading 8509",
+        "Went into \"Other appliances\"",
+        "Settled on 8509.80.50",
+        "Worked out the duty at 4.2%"
+      ],
+      "error": null,
+      "searched": "8509.80.10",
+      "reasoning": "An electric toothbrush is an electromechanical appliance with a self-contained electric motor, of the kind used domestically and weighing well under 20 kg, so it falls within heading 8509 under Chapter 85 note 4(b). Within 8509 it is not a floor polisher or a kitchen waste disposer, so it goes to \"Other appliances\" (8509.80), and the \"Other\" line 8509.80.50 is the one whose statistical rows name electric toothbrushes. Heading 9603 (toothbrushes) was considered, but the appliance heading and its named statistical rows are the more specific description of a powered toothbrush.",
+      "assumed": [],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 16
+    },
+    {
+      "product": "LEGO 10497 Galaxy Explorer",
+      "code": "9503.00.00",
+      "why": "product name and set number only",
+      "set": "hard",
+      "got": "9503.00.00",
+      "path": [
+        "Tricycles, scooters, pedal cars and similar wheeled toys; dollsʼ carriages; dolls, other toys; reduced-scale (“scaleˮ) models and similar recreational models, working or not; puzzles of all kinds; parts and accessories thereof"
+      ],
+      "asked": [],
+      "toolCalls": 5,
+      "modelCalls": 7,
+      "inputTokens": 23826,
+      "outputTokens": 2453,
+      "steps": [
+        "Read the shipment",
+        "Looked up \"LEGO 10497 Galaxy Explorer\" on the web",
+        "Searched the schedule for \"toy construction set building bricks plastic for assembling models\"",
+        "Searched the schedule for \"toys; reduced-size models; construction sets and construction toys\"",
+        "Opened heading 9503",
+        "Settled on 9503.00.00",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "8714.93.35",
+      "reasoning": "The LEGO 10497 is a children's-style construction toy: a plastic brick set sold in a retail box to build a spaceship and rover model, with minifigures. Heading 9503 covers \"other toys\" and reduced-scale models, and the set is a toy, not a builder's article under 3925 or a machine. Its only tariff line, 9503.00.00, is the line for it.",
+      "assumed": [
+        "The product's age is listed as 18+ (an adult building project) in the lookup. Whether it is an adult collector's model or a child's toy does not change the heading, since 9503 covers toys and recreational models alike. No other fact was needed."
+      ],
+      "lookups": [
+        {
+          "query": "LEGO 10497 Galaxy Explorer",
+          "found": true,
+          "name": "LEGO 10497 Galaxy Explorer",
+          "brand": "LEGO",
+          "what_it_is": "Construction toy: a LEGO building set (model kit) of a spaceship with a surface rover, sold as an adult building project. It is a LEGO Icons set, released in 2022.",
+          "materials": "",
+          "made_for": "not applicable",
+          "other_facts": "Set 10497-1, 1,254 pieces, 4 to 5 minifigures (sources differ on the count), age 18+. Not powered, no battery. Packaged as a retail box, about 1.76 kg. Designed by Mike Psiaki (Carl Merriam also credited). Released August 1, 2022, retired December 2023. Remake of the 1979 classic 497 Galaxy Explorer",
+          "confidence": "high",
+          "sources": [
+            {
+              "title": "10497 Galaxy Explorer",
+              "url": "https://brickipedia.fandom.com/wiki/10497_Galaxy_Explorer"
+            },
+            {
+              "title": "LEGO Icons 10497 Galaxy Explorer review",
+              "url": "https://brickset.com/article/79236/review-10497-galaxy-explorer"
+            },
+            {
+              "title": "LEGO 10497 Galaxy Explorer",
+              "url": "https://www.brickeconomy.com/set/10497-1/lego-space-galaxy-explorer"
+            },
+            {
+              "title": "LEGO 10497 Galaxy Explorer",
+              "url": "https://brickset.com/sets/10497-1/Galaxy-Explorer"
+            }
+          ]
+        }
+      ],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 19.2
+    },
+    {
+      "product": "Apple AirPods Pro 2",
+      "code": "8518.30.20",
+      "why": "product name only",
+      "set": "hard",
+      "got": "8518.30.20",
+      "path": [
+        "Microphones and stands therefor; loudspeakers, whether or not mounted in their enclosures; headphones and earphones, whether or not combined with a microphone, and sets consisting of a microphone and one or more loudspeakers; audio-frequency electric amplifiers; electric sound amplifier sets; parts thereof",
+        "Headphones and earphones, whether or not combined with a microphone, and sets consisting of a microphone and one or more loudspeakers",
+        "Other"
+      ],
+      "asked": [],
+      "toolCalls": 5,
+      "modelCalls": 7,
+      "inputTokens": 24331,
+      "outputTokens": 1689,
+      "steps": [
+        "Read the shipment",
+        "Looked up \"Apple AirPods Pro 2\" on the web",
+        "Searched the schedule for \"wireless earbuds headphones earphones with microphone and loudspeaker, charging case\"",
+        "Opened heading 8518",
+        "Went into \"Headphones and earphones, whether or not combined with a microphone, and sets consisting of a microphone and one or more loudspeakers\"",
+        "Settled on 8518.30.20",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "9620.00.70",
+      "reasoning": "The goods are wireless in-ear earbuds with Bluetooth, a microphone for calls and noise cancellation, sold as a pair with a charging case. Heading 8518 covers headphones and earphones, whether or not combined with a microphone. Under 8518.30 the only other option is line telephone handsets, which these are not, so the \"Other\" line applies.",
+      "assumed": [],
+      "lookups": [
+        {
+          "query": "Apple AirPods Pro 2",
+          "found": true,
+          "name": "AirPods Pro 2 (with MagSafe Charging Case, USB-C)",
+          "brand": "Apple",
+          "what_it_is": "Wireless in-ear earbuds with active noise cancellation, sold as a pair with a rechargeable charging case that has a speaker and lanyard loop",
+          "materials": "Earbuds and case use printed circuit boards, magnets, a solder containing recycled tin, and plastic components (35% or more recycled plastic in multiple components). The case hinge is aluminum (100% recycled). Specific plastic and housing material types are not stated in the results.",
+          "made_for": "unisex",
+          "other_facts": "Wireless earbuds using Bluetooth 5.3, with built-in rechargeable batteries (each earbud about 49.7 mAh; case about 523 mAh per 3C certification reports). Each earbud weighs 5.3 g; case weighs 50.8 g. Includes silicone ear tips, USB-C charge cable, and a speaker in the case. Introduced 2022 (the USB-",
+          "confidence": "high",
+          "sources": [
+            {
+              "title": "AirPods Pro 2 - Technical Specifications - Apple (BH)",
+              "url": "https://www.apple.com/bh/airpods-pro/specs/"
+            },
+            {
+              "title": "AirPods Pro 2 - Tech Specs - Apple Support",
+              "url": "https://support.apple.com/en-us/111851"
+            },
+            {
+              "title": "AirPods Pro 2 with MagSafe Case (USB‑C) - Tech Specs - Apple Support (SG)",
+              "url": "https://support.apple.com/en-sg/111834"
+            },
+            {
+              "title": "AirPods Pro 2 - Tech Specs - Apple Support (IN)",
+              "url": "https://support.apple.com/en-in/111851"
+            }
+          ]
+        }
+      ],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 14.4
+    },
+    {
+      "product": "a men's down puffer jacket",
+      "code": "6201.40.55",
+      "why": "a note defines recreational performance outerwear; the line depends on the filling",
+      "facts": "Woven nylon shell, filled with 80 percent down, not water resistant, not knitted.",
+      "set": "hard",
+      "got": "6201.40.55",
+      "path": [
+        "Men's or boys' overcoats, carcoats, capes, cloaks, anoraks (including ski jackets), windbreakers and similar articles (including padded, sleeveless jackets), other than those of heading 6203",
+        "Of man-made fibers",
+        "Anoraks (including ski-jackets), windbreakers and similar articles (including padded, sleeveless jackets)",
+        "Other",
+        "Containing 15 percent or more by weight of down and waterfowl plumage and of which down comprises 35 percent or more by weight; containing 10 percent or more by weight of down"
+      ],
+      "asked": [],
+      "toolCalls": 6,
+      "modelCalls": 8,
+      "inputTokens": 38009,
+      "outputTokens": 2712,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"men's jacket padded with down, outerwear, of textile fabric\"",
+        "Opened heading 6201",
+        "Went into \"Of man-made fibers\"",
+        "Went into \"Anoraks (including ski-jackets), windbreakers and similar articles (including padded, sleeveless jackets)\"",
+        "Went into \"Other\"",
+        "Settled on 6201.40.55",
+        "Worked out the duty at 4.4%"
+      ],
+      "error": null,
+      "searched": "6201.40.55",
+      "reasoning": "A men's down puffer jacket is a jacket with sleeves, so it falls in heading 6201 (men's anoraks, windbreakers and similar articles, including padded jackets) rather than 6203 or the knitted 6101. Its fill is down, which places it in the man-made fiber shell subheading and then the down-containing line 6201.40.55.00 ahead of the \"Other\" line. The recreational performance outerwear line was not taken because it requires sealed seams, water resistance and five or more listed features that I have no facts about (Chapter 62 additional U.S. note 3).",
+      "assumed": [
+        "Not given and not askable in this run: (1) the shell is woven, not knitted; if knitted it would go to 6101 instead. (2) The shell fabric is man-made fibers (typical nylon or polyester); if cotton, wool or silk it would go to 6201.30, 6201.20 or 6201.90 instead. (3) The jacket is not recreational performance outerwear (no sealed seams, water resistance or five or more listed features); if it is, the recreational performance outerwear line would apply. (4) The down content is at or above the threshold in the 6201.40.55.00 line; if the fill is below it, the \"Other\" line under 6201.40 would apply."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 16.9
+    },
+    {
+      "product": "a silicone phone case",
+      "code": "3926.90.99",
+      "why": "sits between plastic articles and cases carried in the pocket; rests on customs rulings",
+      "facts": "A fitted shell that snaps onto the back of the phone, with no flap or closure.",
+      "set": "hard",
+      "got": "3926.90.99",
+      "path": [
+        "Other articles of plastics and articles of other materials of headings 3901 to 3914",
+        "Other",
+        "Other"
+      ],
+      "asked": [],
+      "toolCalls": 5,
+      "modelCalls": 7,
+      "inputTokens": 30949,
+      "outputTokens": 2862,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"silicone phone case, protective cover for mobile phone\"",
+        "Searched the schedule for \"other articles of plastics, silicone cover for mobile telephone\"",
+        "Opened heading 3926",
+        "Went into \"Other\"",
+        "Settled on 3926.90.99",
+        "Worked out the duty at 5.3%"
+      ],
+      "error": null,
+      "searched": "3910.00.00",
+      "reasoning": "A silicone phone case is a protective cover for a phone, not a travel or carrying container, so heading 4202 does not reach it, and silicone is a polymer treated as plastics in chapter 39, so the goods are an other article of plastics under heading 3926. None of the named 3926.90 lines (buckets, pacifiers, handles, photo albums, etc.) describes a phone case, so the \"Other\" line 3926.90.99 applies.",
+      "assumed": [
+        "Assumed the case is solid silicone with no leather, textile or metal components, and is a protective cover rather than a container of heading 4202. The schedule's chapter 39 note 2(l) excludes synthetic rubber, which I took silicone not to be. If the case were made of leather or textile, it would go to heading 4202 instead; if it were vulcanized rubber, to heading 4016."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 17.1
+    }
+  ]
+}

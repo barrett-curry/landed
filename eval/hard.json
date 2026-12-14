@@ -1,0 +1,18 @@
+[
+  { "product": "AQ3366-601", "code": "6403.91.60", "why": "model number only; a chapter note limits what counts as sports footwear" },
+  { "product": "men's leather high top basketball sneakers", "code": "6403.91.60", "why": "a chapter note limits what counts as sports footwear", "facts": "Leather upper, rubber sole, covers the ankle, no spikes or cleats, not welted." },
+  { "product": "men's running shoes with mesh uppers", "code": "6404.11.90", "why": "a chapter note defines training shoes and the like; the line depends on value", "facts": "Textile mesh upper with no leather, rubber sole, worth about 60 dollars a pair." },
+  { "product": "rubber rain boots", "code": "6401.92.90", "why": "sits between waterproof footwear and other rubber footwear", "facts": "Molded in one piece from natural rubber, not PVC, waterproof, reach the middle of the calf." },
+  { "product": "a smartwatch", "code": "8517.62.00", "why": "looks like a watch, classified as a communication device; rests on customs rulings", "facts": "Worn on the wrist, connects to a phone by Bluetooth, sends and receives messages and data, also tells the time." },
+  { "product": "a frozen pepperoni pizza", "code": "1905.90.90", "why": "a chapter note moves food to another chapter above 20 percent meat", "facts": "Meat is well under 20 percent of the weight." },
+  { "product": "a kitchen knife set in a wooden block", "code": "8211.10.00", "why": "a set of different articles sold together", "facts": "Several different stainless steel knives sold together as one set with the block." },
+  { "product": "a maple cutting board", "code": "4419.90.91", "why": "the heading splits by kind of wood", "facts": "Solid maple, which is not bamboo and not a tropical wood." },
+  { "product": "a leather wallet", "code": "4202.31.60", "why": "several headings cover leather goods", "facts": "Cowhide, not reptile leather." },
+  { "product": "Hydro Flask 32 oz Wide Mouth", "code": "9617.00.10", "why": "product name only; a steel bottle that is classified as a vacuum flask by capacity" },
+  { "product": "Dyson V15 Detect", "code": "8508.11.00", "why": "product name only" },
+  { "product": "an electric toothbrush", "code": "8509.80.50", "why": "sits between brushes and electric appliances" },
+  { "product": "LEGO 10497 Galaxy Explorer", "code": "9503.00.00", "why": "product name and set number only" },
+  { "product": "Apple AirPods Pro 2", "code": "8518.30.20", "why": "product name only" },
+  { "product": "a men's down puffer jacket", "code": "6201.40.55", "why": "a note defines recreational performance outerwear; the line depends on the filling", "facts": "Woven nylon shell, filled with 80 percent down, not water resistant, not knitted." },
+  { "product": "a silicone phone case", "code": "3926.90.99", "why": "sits between plastic articles and cases carried in the pocket; rests on customs rulings", "facts": "A fitted shell that snaps onto the back of the phone, with no flap or closure." }
+]

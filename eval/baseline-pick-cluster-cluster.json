@@ -1,0 +1,1118 @@
+{
+  "ranAt": "2026-12-13T23:52:36.450Z",
+  "kind": "pick",
+  "provider": "cluster",
+  "search": "cluster",
+  "totals": {
+    "everyday": {
+      "cases": 48,
+      "line": 46,
+      "subheading": 47,
+      "heading": 48,
+      "madeUp": 1,
+      "noAnswer": 0,
+      "offered": 46,
+      "seconds": 2.2
+    },
+    "hard": {
+      "cases": 16,
+      "line": 9,
+      "subheading": 11,
+      "heading": 13,
+      "madeUp": 1,
+      "noAnswer": 1,
+      "offered": 9,
+      "seconds": 9
+    }
+  },
+  "cases": [
+    {
+      "product": "men's leather hiking boots",
+      "code": "6403.91.60",
+      "set": "development",
+      "got": "6403.91.60",
+      "exists": true,
+      "offered": true,
+      "reply": "6403.91.60",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 2.3
+    },
+    {
+      "product": "a smartphone",
+      "code": "8517.13.00",
+      "set": "development",
+      "got": "8517.13.00",
+      "exists": true,
+      "offered": true,
+      "reply": "8517.13.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1.4
+    },
+    {
+      "product": "a laptop computer",
+      "code": "8471.30.01",
+      "set": "development",
+      "got": "8471.30.01",
+      "exists": true,
+      "offered": true,
+      "reply": "8471.30.01",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 2
+    },
+    {
+      "product": "a bag of roasted coffee beans",
+      "code": "0901.21.00",
+      "set": "development",
+      "got": "0901.21.00",
+      "exists": true,
+      "offered": true,
+      "reply": "0901.21.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1.4
+    },
+    {
+      "product": "a cotton t-shirt",
+      "code": "6109.10.00",
+      "set": "development",
+      "got": "6109.10.00",
+      "exists": true,
+      "offered": true,
+      "reply": "6109.10.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1
+    },
+    {
+      "product": "a leather handbag worth about 200 dollars",
+      "code": "4202.21.90",
+      "set": "development",
+      "got": "4202.21.90",
+      "exists": true,
+      "offered": true,
+      "reply": "4202.21.90",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1.4
+    },
+    {
+      "product": "sunglasses",
+      "code": "9004.10.00",
+      "set": "development",
+      "got": "9004.10.00",
+      "exists": true,
+      "offered": true,
+      "reply": "9004.10.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 0.6
+    },
+    {
+      "product": "a ceramic coffee mug",
+      "code": "6912.00.44",
+      "set": "development",
+      "got": "6912.00.44",
+      "exists": true,
+      "offered": true,
+      "reply": "6912.00.44",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1.1
+    },
+    {
+      "product": "a portable phone charger power bank",
+      "code": "8507.60.00",
+      "set": "development",
+      "got": "8507.60.00",
+      "exists": true,
+      "offered": true,
+      "reply": "8507.60.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 10.2
+    },
+    {
+      "product": "cotton bath towels",
+      "code": "6302.60.00",
+      "set": "development",
+      "got": "6302.60.00",
+      "exists": true,
+      "offered": true,
+      "reply": "6302.60.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 0.9
+    },
+    {
+      "product": "a jar of honey",
+      "code": "0409.00.00",
+      "set": "development",
+      "got": "0409.00.00",
+      "exists": true,
+      "offered": true,
+      "reply": "0409.00.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 0.9
+    },
+    {
+      "product": "a bag of frozen shrimp",
+      "code": "0306.17.00",
+      "set": "development",
+      "got": "0306.17.00",
+      "exists": true,
+      "offered": true,
+      "reply": "0306.17.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1.1
+    },
+    {
+      "product": "dry dog food",
+      "code": "2309.10.00",
+      "set": "development",
+      "got": "2309.10.00",
+      "exists": true,
+      "offered": true,
+      "reply": "2309.10.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 0.8
+    },
+    {
+      "product": "a bottle of champagne",
+      "code": "2204.10.00",
+      "set": "development",
+      "got": "2204.10.00",
+      "exists": true,
+      "offered": true,
+      "reply": "2204.10.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1.2
+    },
+    {
+      "product": "LED light bulbs",
+      "code": "8539.52.00",
+      "set": "development",
+      "got": "8539.52.00",
+      "exists": true,
+      "offered": true,
+      "reply": "8539.52.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1
+    },
+    {
+      "product": "solar panels for a roof",
+      "code": "8541.43.00",
+      "set": "development",
+      "got": "8541.43.00",
+      "exists": true,
+      "offered": true,
+      "reply": "8541.43.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1
+    },
+    {
+      "product": "a microwave oven",
+      "code": "8516.50.00",
+      "set": "development",
+      "got": "8516.50.00",
+      "exists": true,
+      "offered": true,
+      "reply": "8516.50.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1
+    },
+    {
+      "product": "a hair dryer",
+      "code": "8516.31.00",
+      "set": "development",
+      "got": "8516.31.00",
+      "exists": true,
+      "offered": true,
+      "reply": "8516.31.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1
+    },
+    {
+      "product": "a soccer ball",
+      "code": "9506.62.40",
+      "set": "development",
+      "got": "9506.62.40",
+      "exists": true,
+      "offered": true,
+      "reply": "9506.62.40",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 0.9
+    },
+    {
+      "product": "a set of golf clubs",
+      "code": "9506.31.00",
+      "set": "development",
+      "got": "9506.31.00",
+      "exists": true,
+      "offered": true,
+      "reply": "9506.31.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 0.8
+    },
+    {
+      "product": "a nylon backpack",
+      "code": "4202.92.31",
+      "set": "development",
+      "got": "4202.92.31",
+      "exists": true,
+      "offered": true,
+      "reply": "4202.92.31",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 2.8
+    },
+    {
+      "product": "lipstick",
+      "code": "3304.10.00",
+      "set": "development",
+      "got": "3304.10.00",
+      "exists": true,
+      "offered": true,
+      "reply": "3304.10.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 0.9
+    },
+    {
+      "product": "a video game console",
+      "code": "9504.50.00",
+      "set": "development",
+      "got": "9504.50.00",
+      "exists": true,
+      "offered": true,
+      "reply": "9504.50.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1
+    },
+    {
+      "product": "a cotton sweater",
+      "code": "6110.20.20",
+      "set": "development",
+      "got": "6110.20.60",
+      "exists": false,
+      "offered": false,
+      "reply": "6110.20.60",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": false,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 27.5
+    },
+    {
+      "product": "toothpaste",
+      "code": "3306.10.00",
+      "set": "held-out",
+      "got": "3306.10.00",
+      "exists": true,
+      "offered": true,
+      "reply": "3306.10.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 0.9
+    },
+    {
+      "product": "an electric guitar",
+      "code": "9207.90.00",
+      "set": "held-out",
+      "got": "9207.90.00",
+      "exists": true,
+      "offered": true,
+      "reply": "9207.90.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1.5
+    },
+    {
+      "product": "ballpoint pens",
+      "code": "9608.10.00",
+      "set": "held-out",
+      "got": "9608.10.00",
+      "exists": true,
+      "offered": true,
+      "reply": "9608.10.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1
+    },
+    {
+      "product": "raw shelled cashew nuts",
+      "code": "0801.32.00",
+      "set": "held-out",
+      "got": "0801.32.00",
+      "exists": true,
+      "offered": true,
+      "reply": "0801.32.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 0.9
+    },
+    {
+      "product": "a tennis racket",
+      "code": "9506.51.20",
+      "set": "held-out",
+      "got": "9506.51.20",
+      "exists": true,
+      "offered": true,
+      "reply": "9506.51.20",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1.1
+    },
+    {
+      "product": "a stuffed teddy bear",
+      "code": "9503.00.00",
+      "set": "held-out",
+      "got": "9503.00.00",
+      "exists": true,
+      "offered": false,
+      "reply": "9503.00.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1.5
+    },
+    {
+      "product": "an electric bicycle",
+      "code": "8711.60.00",
+      "set": "held-out",
+      "got": "8711.60.00",
+      "exists": true,
+      "offered": true,
+      "reply": "8711.60.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1.2
+    },
+    {
+      "product": "a folding umbrella",
+      "code": "6601.91.00",
+      "set": "held-out",
+      "got": "6601.91.00",
+      "exists": true,
+      "offered": true,
+      "reply": "6601.91.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 2
+    },
+    {
+      "product": "paperback novels",
+      "code": "4901.99.00",
+      "set": "held-out",
+      "got": "4901.99.00",
+      "exists": true,
+      "offered": true,
+      "reply": "4901.99.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1
+    },
+    {
+      "product": "a deck of playing cards",
+      "code": "9504.40.00",
+      "set": "held-out",
+      "got": "9504.40.00",
+      "exists": true,
+      "offered": true,
+      "reply": "9504.40.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 0.8
+    },
+    {
+      "product": "scented candles",
+      "code": "3406.00.00",
+      "set": "held-out",
+      "got": "3406.00.00",
+      "exists": true,
+      "offered": true,
+      "reply": "3406.00.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1
+    },
+    {
+      "product": "a men's leather belt",
+      "code": "4203.30.00",
+      "set": "held-out",
+      "got": "4203.30.00",
+      "exists": true,
+      "offered": true,
+      "reply": "4203.30.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 0.9
+    },
+    {
+      "product": "ground black pepper",
+      "code": "0904.12.00",
+      "set": "held-out",
+      "got": "0904.12.00",
+      "exists": true,
+      "offered": true,
+      "reply": "0904.12.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1.1
+    },
+    {
+      "product": "toilet paper",
+      "code": "4818.10.00",
+      "set": "held-out",
+      "got": "4818.10.00",
+      "exists": true,
+      "offered": true,
+      "reply": "4818.10.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 0.8
+    },
+    {
+      "product": "a fishing rod",
+      "code": "9507.10.00",
+      "set": "held-out",
+      "got": "9507.10.00",
+      "exists": true,
+      "offered": true,
+      "reply": "9507.10.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1
+    },
+    {
+      "product": "bottled beer",
+      "code": "2203.00.00",
+      "set": "held-out",
+      "got": "2203.00.00",
+      "exists": true,
+      "offered": true,
+      "reply": "2203.00.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1
+    },
+    {
+      "product": "wooden pencils",
+      "code": "9609.10.00",
+      "set": "held-out",
+      "got": "9609.10.00",
+      "exists": true,
+      "offered": true,
+      "reply": "9609.10.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 0.8
+    },
+    {
+      "product": "wireless bluetooth earbuds",
+      "code": "8518.30.20",
+      "set": "held-out",
+      "got": "8518.30.20",
+      "exists": true,
+      "offered": true,
+      "reply": "8518.30.20",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1.2
+    },
+    {
+      "product": "green tea bags",
+      "code": "0902.10.90",
+      "set": "held-out",
+      "got": "0902.10.90",
+      "exists": true,
+      "offered": true,
+      "reply": "0902.10.90",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1.2
+    },
+    {
+      "product": "extra virgin olive oil",
+      "code": "1509.20.20",
+      "set": "held-out",
+      "got": "1509.20.20",
+      "exists": true,
+      "offered": true,
+      "reply": "1509.20.20",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 15.3
+    },
+    {
+      "product": "an acoustic guitar",
+      "code": "9202.90.40",
+      "set": "held-out",
+      "got": "9202.90.40",
+      "exists": true,
+      "offered": true,
+      "reply": "9202.90.40",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1.1
+    },
+    {
+      "product": "wine glasses",
+      "code": "7013.28.20",
+      "set": "held-out",
+      "got": "7013.28.20",
+      "exists": true,
+      "offered": true,
+      "reply": "7013.28.20",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1.6
+    },
+    {
+      "product": "a cast iron skillet",
+      "code": "7323.91.50",
+      "set": "held-out",
+      "got": "7323.91.50",
+      "exists": true,
+      "offered": true,
+      "reply": "7323.91.50",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 0.8
+    },
+    {
+      "product": "a basketball",
+      "code": "9506.62.80",
+      "set": "held-out",
+      "got": "9506.69.60",
+      "exists": true,
+      "offered": true,
+      "reply": "9506.69.60",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": false,
+        "subheading": false,
+        "heading": true
+      },
+      "seconds": 1.3
+    },
+    {
+      "product": "AQ3366-601",
+      "code": "6403.91.60",
+      "set": "hard",
+      "got": "8518.90.20",
+      "exists": true,
+      "offered": false,
+      "reply": "8518.90.20",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 26.2
+    },
+    {
+      "product": "men's leather high top basketball sneakers",
+      "code": "6403.91.60",
+      "set": "hard",
+      "got": "6403.19.40",
+      "exists": true,
+      "offered": true,
+      "reply": "6403.19.40",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": false,
+        "subheading": false,
+        "heading": true
+      },
+      "seconds": 3.5
+    },
+    {
+      "product": "men's running shoes with mesh uppers",
+      "code": "6404.11.90",
+      "set": "hard",
+      "got": "6404.11.89",
+      "exists": true,
+      "offered": false,
+      "reply": "6404.11.89",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": false,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 2.6
+    },
+    {
+      "product": "rubber rain boots",
+      "code": "6401.92.90",
+      "set": "hard",
+      "got": "6401.99.60",
+      "exists": true,
+      "offered": false,
+      "reply": "6401.99.60",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": false,
+        "subheading": false,
+        "heading": true
+      },
+      "seconds": 10.3
+    },
+    {
+      "product": "a smartwatch",
+      "code": "8517.62.00",
+      "set": "hard",
+      "got": "9102.12.80",
+      "exists": true,
+      "offered": false,
+      "reply": "9102.12.80",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 1.3
+    },
+    {
+      "product": "a frozen pepperoni pizza",
+      "code": "1905.90.90",
+      "set": "hard",
+      "got": "1905.90.55",
+      "exists": false,
+      "offered": false,
+      "reply": "1905.90.5580",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": false,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 18.9
+    },
+    {
+      "product": "a kitchen knife set in a wooden block",
+      "code": "8211.10.00",
+      "set": "hard",
+      "got": "8211.10.00",
+      "exists": true,
+      "offered": true,
+      "reply": "8211.10.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1
+    },
+    {
+      "product": "a maple cutting board",
+      "code": "4419.90.91",
+      "set": "hard",
+      "got": "4419.90.91",
+      "exists": true,
+      "offered": true,
+      "reply": "4419.90.91",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1.4
+    },
+    {
+      "product": "a leather wallet",
+      "code": "4202.31.60",
+      "set": "hard",
+      "got": "4202.31.60",
+      "exists": true,
+      "offered": true,
+      "reply": "4202.31.60",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1.3
+    },
+    {
+      "product": "Hydro Flask 32 oz Wide Mouth",
+      "code": "9617.00.10",
+      "set": "hard",
+      "got": "9617.00.10",
+      "exists": true,
+      "offered": true,
+      "reply": "9617.00.10",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1.6
+    },
+    {
+      "product": "Dyson V15 Detect",
+      "code": "8508.11.00",
+      "set": "hard",
+      "got": "8508.11.00",
+      "exists": true,
+      "offered": true,
+      "reply": "8508.11.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1.2
+    },
+    {
+      "product": "an electric toothbrush",
+      "code": "8509.80.50",
+      "set": "hard",
+      "got": "8509.80.50",
+      "exists": true,
+      "offered": true,
+      "reply": "8509.80.50",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 10.2
+    },
+    {
+      "product": "LEGO 10497 Galaxy Explorer",
+      "code": "9503.00.00",
+      "set": "hard",
+      "got": "9503.00.00",
+      "exists": true,
+      "offered": false,
+      "reply": "9503.00.00",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1.3
+    },
+    {
+      "product": "Apple AirPods Pro 2",
+      "code": "8518.30.20",
+      "set": "hard",
+      "got": "8518.30.20",
+      "exists": true,
+      "offered": true,
+      "reply": "8518.30.20",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1.3
+    },
+    {
+      "product": "a men's down puffer jacket",
+      "code": "6201.40.55",
+      "set": "hard",
+      "got": "6201.40.55",
+      "exists": true,
+      "offered": true,
+      "reply": "6201.40.55",
+      "stopped": "stop",
+      "error": null,
+      "score": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 1.3
+    },
+    {
+      "product": "a silicone phone case",
+      "code": "3926.90.99",
+      "set": "hard",
+      "got": null,
+      "exists": false,
+      "offered": false,
+      "reply": "",
+      "stopped": "length",
+      "error": null,
+      "score": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 60.5
+    }
+  ]
+}

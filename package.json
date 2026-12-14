@@ -1,0 +1,42 @@
+{
+  "name": "landed",
+  "version": "0.1.0",
+  "description": "An agent that classifies a product against the US tariff schedule and estimates what it costs to import",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "serve": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test",
+    "fetch-tariff": "node scripts/fetch-tariff.js",
+    "load-tariff": "node scripts/load-tariff.js",
+    "load-outline": "node scripts/load-outline.js",
+    "fetch-notes": "node scripts/fetch-notes.js",
+    "load-notes": "node scripts/load-notes.js",
+    "create-index": "node scripts/create-index.js",
+    "search": "node scripts/search.js",
+    "rate-coverage": "node scripts/rate-coverage.js",
+    "eval-search": "node scripts/eval-search.js",
+    "eval-agent": "node scripts/eval-agent.js",
+    "run-study": "node scripts/run-study.js",
+    "eval-baselines": "node scripts/eval-baselines.js",
+    "bench-embeddings": "node scripts/bench-embeddings.js",
+    "embedding-study": "node scripts/embedding-study.js"
+  },
+  "author": "Barrett Curry",
+  "license": "ISC",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "@langchain/anthropic": "^1.6.9",
+    "@langchain/core": "^1.5.4",
+    "@langchain/langgraph": "^1.8.0",
+    "@langchain/openai": "^1.8.8",
+    "express": "^4.19.2",
+    "mongodb": "^7.10.0",
+    "pdfjs-dist": "^6.5.438",
+    "zod": "^4.6.7"
+  }
+}

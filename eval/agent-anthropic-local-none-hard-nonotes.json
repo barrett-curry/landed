@@ -1,0 +1,867 @@
+{
+  "ranAt": "2026-12-13T20:41:11.919Z",
+  "provider": "anthropic",
+  "search": "local",
+  "answers": "none",
+  "lookup": true,
+  "notes": false,
+  "set": "hard",
+  "totals": {
+    "all": {
+      "cases": 16,
+      "line": 13,
+      "subheading": 14,
+      "heading": 16,
+      "unfinished": 0,
+      "searchLine": 3,
+      "searchHeading": 8,
+      "questions": 0,
+      "toolCalls": 5.4,
+      "seconds": 16.6
+    },
+    "hard": {
+      "cases": 16,
+      "line": 13,
+      "subheading": 14,
+      "heading": 16,
+      "unfinished": 0,
+      "searchLine": 3,
+      "searchHeading": 8,
+      "questions": 0,
+      "toolCalls": 5.4,
+      "seconds": 16.6
+    }
+  },
+  "cases": [
+    {
+      "product": "AQ3366-601",
+      "code": "6403.91.60",
+      "why": "model number only; a chapter note limits what counts as sports footwear",
+      "set": "hard",
+      "got": "6403.19.40",
+      "path": [
+        "Footwear with outer soles of rubber, plastics, leather or composition leather and uppers of leather",
+        "Sports footwear",
+        "Other",
+        "For men, youths and boys",
+        "Other",
+        "Other"
+      ],
+      "asked": [],
+      "toolCalls": 8,
+      "steps": [
+        "Read the shipment",
+        "Looked up \"AQ3366-601\" on the web",
+        "Searched the schedule for \"athletic sneakers high-top footwear leather upper rubber outer sole\"",
+        "Opened heading 6403",
+        "Went into \"Sports footwear\"",
+        "Went into \"Other\"",
+        "Went into \"For men, youths and boys\"",
+        "Went into \"Other\"",
+        "Settled on 6403.19.40",
+        "Worked out the duty at 4.3%"
+      ],
+      "error": null,
+      "searched": "8714.92.10",
+      "reasoning": "AQ3366-601 is the Nike x Riccardo Tisci Air Force 1 High sneaker, a leather-upper athletic shoe made for men. Leather uppers place it in heading 6403, and as a basketball-style sports shoe it falls under sports footwear for men, not golf shoes, giving 6403.19.40 \"Other\".",
+      "assumed": [
+        "The web lookup had low confidence and did not give the outsole material, so I took the rubber/plastics outsole that heading 6403 requires as given. The construction was also not confirmed. I assumed the shoe is not welted (the Air Force 1 is cupsole-built). If it were welted, the line would be 6403.19 \"Welt footwear\" for men under sports footwear, a different line. The leather upper is taken from the lookup result, not confirmed by the user."
+      ],
+      "lookups": [
+        {
+          "query": "AQ3366-601",
+          "found": true,
+          "name": "Riccardo Tisci x NikeLab Air Force 1 High \"Victorious Minotaurs\" (style code AQ3366-601)",
+          "brand": "Nike",
+          "what_it_is": "Athletic sneaker: a high-top basketball-style lifestyle shoe in the Nike Air Force 1 line, a collaboration with designer Riccardo Tisci (Nike Lab). Sold under several nicknames (\"Victorious Minotaurs\", \"Icarus\", \"All-Star 2018 Pink\"), all tied to the same style code AQ3366-601.",
+          "materials": "Upper: leather (described as Sunblush leather). Midsole: white Air-cushioned midsole. Outsole: Team Orange outsole with textured pattern (outsole material not stated in the results).",
+          "made_for": "men",
+          "other_facts": "",
+          "confidence": "low",
+          "sources": [
+            {
+              "title": "Nike Air Force 1 High RT ‘Riccardl Tisci’Victorious AQ3366-601 191885907314| eBay",
+              "url": "https://www.ebay.com/itm/117372777675"
+            },
+            {
+              "title": "Nike Lab Air Force 1 High x Riccardo Tisci Pink 2018 AQ3366-601 Men’s Size 9.5",
+              "url": "https://www.ebay.com/itm/375106284725"
+            },
+            {
+              "title": "Size 9.5 - Riccardo Tisci x NikeLab Air Force 1 High Victorious Minotaurs for sale online",
+              "url": "https://www.ebay.com/p/10039808791"
+            },
+            {
+              "title": "Buy Riccardo Tisci x NikeLab Air Force 1 High 'Victorious Minotaurs' - AQ3366 601",
+              "url": "https://www.goat.com/sneakers/riccardo-tisci-x-nikelab-air-force-1-high-victorious-minotaurs-aq3366-601"
+            }
+          ]
+        }
+      ],
+      "agent": {
+        "line": false,
+        "subheading": false,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 22
+    },
+    {
+      "product": "men's leather high top basketball sneakers",
+      "code": "6403.91.60",
+      "why": "a chapter note limits what counts as sports footwear",
+      "facts": "Leather upper, rubber sole, covers the ankle, no spikes or cleats, not welted.",
+      "set": "hard",
+      "got": "6403.19.40",
+      "path": [
+        "Footwear with outer soles of rubber, plastics, leather or composition leather and uppers of leather",
+        "Sports footwear",
+        "Other",
+        "For men, youths and boys",
+        "Other",
+        "Other"
+      ],
+      "asked": [],
+      "toolCalls": 8,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"men's leather basketball sneakers with rubber soles, sports footwear\"",
+        "Opened heading 6403",
+        "Went into \"Sports footwear\"",
+        "Went into \"Other\"",
+        "Went into \"For men, youths and boys\"",
+        "Went into \"Other\"",
+        "Went into \"Welt footwear\"",
+        "Settled on 6403.19.40",
+        "Worked out the duty at 4.3%"
+      ],
+      "error": null,
+      "searched": "6403.91.60",
+      "reasoning": "Basketball sneakers with leather uppers and rubber or plastic outer soles fall in heading 6403, since the upper is leather and the outer sole is not textile. They are sports footwear (basketball shoes are named in 6403.19), for men, and not golf shoes, so they go under 6403.19 \"Other\" for men, youths and boys, which is 6403.19.40.",
+      "assumed": [
+        "Construction was not given. I took the shoes as not welt footwear, which is the usual build for basketball high-tops (cemented or vulcanized soles), so 6403.19.40 applies. If they were welt-constructed, the line would be 6403.19.20 (Welt footwear, Other, rate Free). The upper was taken as leather as stated, and the sole as rubber or plastics, not leather."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": false,
+        "subheading": false,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 21.5
+    },
+    {
+      "product": "men's running shoes with mesh uppers",
+      "code": "6404.11.90",
+      "why": "a chapter note defines training shoes and the like; the line depends on value",
+      "facts": "Textile mesh upper with no leather, rubber sole, worth about 60 dollars a pair.",
+      "set": "hard",
+      "got": "6404.11.90",
+      "path": [
+        "Footwear with outer soles of rubber, plastics, leather or composition leather and uppers of textile materials",
+        "Footwear with outer soles of rubber or plastics",
+        "Sports footwear; tennis shoes, basketball shoes, gym shoes, training shoes and the like",
+        "Other",
+        "Valued over $12/pair"
+      ],
+      "asked": [],
+      "toolCalls": 6,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"men's running shoes with textile uppers, athletic footwear\"",
+        "Opened heading 6404",
+        "Went into \"Footwear with outer soles of rubber or plastics\"",
+        "Went into \"Sports footwear; tennis shoes, basketball shoes, gym shoes, training shoes and the like\"",
+        "Went into \"Other\"",
+        "Settled on 6404.11.90",
+        "Worked out the duty at 20%"
+      ],
+      "error": null,
+      "searched": "6404.11.51",
+      "reasoning": "Heading 6404 covers footwear with rubber or plastics outer soles and textile uppers; mesh is a textile. Within 6404.11 (sports footwear, training shoes), the leather-upper line does not apply because the uppers are textile, so the choice falls to the value brackets under \"Other\" for the 6404.11.90 line, valued over $12 a pair.",
+      "assumed": [
+        "The value per pair was not given and could not be looked up. I took the over $12 per pair bracket, which most men's running shoes fall in. If the pair is valued at $12 or less, the line would instead be one of the lower value brackets in 6404.11 (for example 6404.11.75 for $3 to $6.50, or the bracket for $6.50 to $12 under \"Other\"), at a different duty rate."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 14.2
+    },
+    {
+      "product": "rubber rain boots",
+      "code": "6401.92.90",
+      "why": "sits between waterproof footwear and other rubber footwear",
+      "facts": "Molded in one piece from natural rubber, not PVC, waterproof, reach the middle of the calf.",
+      "set": "hard",
+      "got": "6401.92.90",
+      "path": [
+        "Waterproof footwear with outer soles and uppers of rubber or plastics, the uppers of which are neither fixed to the sole nor assembled by stitching, riveting, nailing, screwing, plugging or similar processes",
+        "Other footwear",
+        "Covering the ankle but not covering the knee",
+        "Other",
+        "Other"
+      ],
+      "asked": [],
+      "toolCalls": 6,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"rubber rain boots footwear\"",
+        "Opened heading 6401",
+        "Went into \"Other footwear\"",
+        "Went into \"Covering the ankle but not covering the knee\"",
+        "Went into \"Other\"",
+        "Settled on 6401.92.90",
+        "Worked out the duty at 37.5%"
+      ],
+      "error": null,
+      "searched": "6401.99.80",
+      "reasoning": "Rubber rain boots are waterproof footwear with rubber outer soles and rubber uppers, and their uppers are not fixed to the sole by stitching or similar processes, so heading 6401 applies rather than 6402 or 6403. They are taken to cover the ankle but not the knee, and the rubber is not PVC (over 90 percent of the surface), which leads to 6401.92.90 \"Other\".",
+      "assumed": [
+        "Facts not given and not looked up: (1) Height. Taken as ankle height, not covering the knee. If knee-high, the line would be under 6401.99 (Other, covering the knee), not 6401.92. (2) Construction. Taken as uppers not fixed to the sole by stitching, riveting or similar, as with molded one-piece rubber boots. If the uppers are stitched or otherwise assembled to the sole, heading 6402 would apply instead. (3) No protective metal toe-cap, which would give 6401.10.00. (4) Not ski or snowboard boots. (5) Material taken as rubber, not PVC."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": true
+      },
+      "seconds": 17
+    },
+    {
+      "product": "a smartwatch",
+      "code": "8517.62.00",
+      "why": "looks like a watch, classified as a communication device; rests on customs rulings",
+      "facts": "Worn on the wrist, connects to a phone by Bluetooth, sends and receives messages and data, also tells the time.",
+      "set": "hard",
+      "got": "8517.62.00",
+      "path": [
+        "Telephone sets, including smartphones and other telephones for cellular networks or for other wireless networks; other apparatus for the transmission or reception of voice, images or other data, including apparatus for communication in a wired or wireless network (such as a local or wide area network), other than transmission or reception apparatus of heading 8443, 8525, 8527 or 8528; parts thereof",
+        "Other apparatus for transmission or reception of voice, images or other data, including apparatus for communication in a wired or wireless network (such as a local or wide area network)",
+        "Machines for the reception, conversion and transmission or regeneration of voice, images or other data, including switching and routing apparatus"
+      ],
+      "asked": [],
+      "toolCalls": 5,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"smartwatch wrist-worn device for receiving, converting and transmitting voice, images and data\"",
+        "Searched the schedule for \"machines for reception, conversion and transmission or regeneration of voice, images or other data, including communication apparatus\"",
+        "Opened heading 8517",
+        "Went into \"Other apparatus for transmission or reception of voice, images or other data, including apparatus for communication in a wired or wireless network (such as a local or wide area network)\"",
+        "Settled on 8517.62.00",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "9102.91.80",
+      "reasoning": "A smartwatch receives, converts and transmits voice and data, so it falls under heading 8517, which covers apparatus for transmission or reception of voice, images or other data. Within it, 8517.62 covers machines for the reception, conversion and transmission or regeneration of voice, images or other data, which describes the device better than 8517.61 (base stations) or 8517.69 (other). The watch heading 9102 describes timekeeping, and the communication function is what defines the smartwatch.",
+      "assumed": [
+        "You gave only \"a smartwatch\", with no detail on its functions. I assumed it has a communication function (phone pairing, calls, messages or data transfer over a wireless link), which is what makes it a smartwatch. If it were only a timepiece with fitness or display features and no data transmission or reception, the heading would instead be 9102 (wrist watches), so that is the line the other answer would lead to."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 12.7
+    },
+    {
+      "product": "a frozen pepperoni pizza",
+      "code": "1905.90.90",
+      "why": "a chapter note moves food to another chapter above 20 percent meat",
+      "facts": "Meat is well under 20 percent of the weight.",
+      "set": "hard",
+      "got": "1905.90.10",
+      "path": [
+        "Bread, pastry, cakes, biscuits and other bakers' wares, whether or not containing cocoa; communion wafers, empty capsules of a kind suitable for pharmaceutical use, sealing wafers, rice paper and similar products",
+        "Other",
+        "Bread, pastry, cakes, biscuits and similar baked products, and puddings, whether or not containing chocolate, fruit, nuts or confectionery"
+      ],
+      "asked": [],
+      "toolCalls": 4,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"frozen pizza with pepperoni topping, bakers' wares\"",
+        "Opened heading 1905",
+        "Went into \"Other\"",
+        "Settled on 1905.90.10",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "0709.60.20",
+      "reasoning": "A frozen pizza is a baked bread-based product, so it falls in heading 1905 (bakers' wares) rather than the vegetable or meat headings. Under 1905.90 (\"Other\"), the line 1905.90.10 covers bread, pastry, cakes, biscuits and similar baked products, which is how pizza is classified, while the pepperoni topping does not take it out of the bakers' wares heading. The residual line 1905.90.90 is not needed.",
+      "assumed": [
+        "I was not told the pizza's exact composition, such as the share of meat, cheese and dough, or whether it is a single-serve or large product. Nothing in the schedule options I reviewed turned on those facts, so I took the pizza as an ordinary frozen pizza with pepperoni topping."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": false,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 15.7
+    },
+    {
+      "product": "a kitchen knife set in a wooden block",
+      "code": "8211.10.00",
+      "why": "a set of different articles sold together",
+      "facts": "Several different stainless steel knives sold together as one set with the block.",
+      "set": "hard",
+      "got": "8211.10.00",
+      "path": [
+        "Knives with cutting blades, serrated or not (including pruning knives), other than knives of heading 8208, and blades and other base metal parts thereof",
+        "Sets of assorted articles"
+      ],
+      "asked": [],
+      "toolCalls": 3,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"kitchen knife set in wooden block\"",
+        "Opened heading 8211",
+        "Settled on 8211.10.00",
+        "The rate is The rate of duty applicable to that article in the set subject to the highest rate of duty, which needs more than the value"
+      ],
+      "error": null,
+      "searched": "8211.92.90",
+      "reasoning": "A kitchen knife set is a set of assorted knives with cutting blades, so it falls in heading 8211, which covers knives with cutting blades. Under GRI 3(b) the knives give the set its essential character, and the wooden block is only a holder, so the set goes to the \"Sets of assorted articles\" line 8211.10.00 rather than to the wooden kitchenware of heading 4419.",
+      "assumed": [
+        "Assumed the set holds only knives and the usual accessories such as a sharpening steel or shears, with steel blades, and that the block is only a storage stand. Not asked, because ask_user is unavailable in this run. If the knives had been a single type sold without a set (a single chef's knife, say), the line would be one of the \"Other\" knife options under 8211.9 instead."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": true
+      },
+      "seconds": 13.7
+    },
+    {
+      "product": "a maple cutting board",
+      "code": "4419.90.91",
+      "why": "the heading splits by kind of wood",
+      "facts": "Solid maple, which is not bamboo and not a tropical wood.",
+      "set": "hard",
+      "got": "4419.90.91",
+      "path": [
+        "Tableware and kitchenware, of wood",
+        "Other",
+        "Other"
+      ],
+      "asked": [],
+      "toolCalls": 4,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"wooden cutting board kitchenware\"",
+        "Opened heading 4419",
+        "Went into \"Other\"",
+        "Settled on 4419.90.91",
+        "Worked out the duty at 3.2%"
+      ],
+      "error": null,
+      "searched": "4407.93.00",
+      "reasoning": "A maple cutting board is kitchenware of wood, so it falls in heading 4419 (tableware and kitchenware, of wood). Maple is neither bamboo nor a tropical wood, so the \"Other\" subheading 4419.90 applies. Within that, it is not forks and spoons, so it goes to 4419.90.91 \"Other\".",
+      "assumed": [],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 8.6
+    },
+    {
+      "product": "a leather wallet",
+      "code": "4202.31.60",
+      "why": "several headings cover leather goods",
+      "facts": "Cowhide, not reptile leather.",
+      "set": "hard",
+      "got": "4202.31.60",
+      "path": [
+        "Trunks, suitcases, vanity cases, attache cases, briefcases, school satchels, spectacle cases, binocular cases, camera cases, musical instrument cases, gun cases, holsters and similar containers; traveling bags, insulated food or beverage bags, toiletry bags, knapsacks and backpacks, handbags, shopping bags, wallets, purses, map cases, cigarette cases, tobacco pouches, tool bags, sports bags, bottle cases, jewelry boxes, powder cases, cutlery cases and similar containers, of leather or of composition leather, of sheeting of plastics, of textile materials, of vulcanized fiber or of paperboard, or wholly or mainly covered with such materials or with paper",
+        "Articles of a kind normally carried in the pocket or in the handbag",
+        "With outer surface of leather or of composition leather",
+        "Other"
+      ],
+      "asked": [],
+      "toolCalls": 5,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"leather wallet pocket purse of leather\"",
+        "Opened heading 4202",
+        "Went into \"Articles of a kind normally carried in the pocket or in the handbag\"",
+        "Went into \"With outer surface of leather or of composition leather\"",
+        "Settled on 4202.31.60",
+        "Worked out the duty at 8%"
+      ],
+      "error": null,
+      "searched": "4202.21.90",
+      "reasoning": "A wallet is named in heading 4202 and is an article normally carried in the pocket or handbag, so it falls under 4202.31, whose outer surface is leather. Within that, the reptile-leather line (4202.31.30) was not chosen because nothing indicated reptile leather, so the \"Other\" line 4202.31.60 applies.",
+      "assumed": [
+        "Whether the outer leather is reptile leather was not given and could not be checked. I took it as not reptile leather. If it were reptile leather, the line would be 4202.31.30 (rate 3.7%) instead of 4202.31.60 (rate 8%)."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": true
+      },
+      "seconds": 10.7
+    },
+    {
+      "product": "Hydro Flask 32 oz Wide Mouth",
+      "code": "9617.00.10",
+      "why": "product name only; a steel bottle that is classified as a vacuum flask by capacity",
+      "set": "hard",
+      "got": "9617.00.10",
+      "path": [
+        "Vacuum flasks and other vacuum vessels, complete; parts thereof other than glass inners",
+        "Vessels",
+        "Having a capacity not exceeding 1 liter"
+      ],
+      "asked": [],
+      "toolCalls": 5,
+      "steps": [
+        "Read the shipment",
+        "Looked up \"Hydro Flask 32 oz Wide Mouth\" on the web",
+        "Searched the schedule for \"vacuum insulated stainless steel drinking bottle flask\"",
+        "Opened heading 9617",
+        "Went into \"Vessels\"",
+        "Settled on 9617.00.10",
+        "Worked out the duty at 7.2%"
+      ],
+      "error": null,
+      "searched": "9617.00.10",
+      "reasoning": "The Hydro Flask is a complete, double-wall vacuum-insulated stainless steel drinking bottle, which is a vacuum flask, so heading 9617 applies rather than glass (7020) or other containers. Its capacity is 32 oz (946 mL), which does not exceed 1 liter, so the line is 9617.00.10 (Vessels, having a capacity not exceeding 1 liter).",
+      "assumed": [
+        "The capacity of 946 mL and the vacuum-insulated stainless steel construction came from the product lookup, not from the user. The lid type (Flex Cap, straw cap, etc.) was not established, but it does not change the heading since the goods are classed as a complete vessel."
+      ],
+      "lookups": [
+        {
+          "query": "Hydro Flask 32 oz Wide Mouth",
+          "found": true,
+          "name": "Hydro Flask 32 oz Wide Mouth Bottle",
+          "brand": "Hydro Flask",
+          "what_it_is": "Insulated drinking bottle (vacuum-insulated stainless steel water bottle) with a wide mouth, sold with a screw-on lid; the lid varies by listing (Flex Cap, Flex Straw Cap, or Hydro Flip/Wide Mouth Straw lid compatibility)",
+          "materials": "Body: 18/8 pro-grade stainless steel with a powder-coat exterior finish. Lid: varies by listing; one review lists silicone as a notable material for the Flex Cap version.",
+          "made_for": "not applicable",
+          "other_facts": "Double-wall vacuum insulated (non-powered). Capacity 32 oz (946 mL). Weight about 15.2 oz (430.9 g) empty. Height about 9.4 in; body diameter about 3.58 in; mouth diameter 2.26 in. Listings describe it as BPA-free and phthalate-free. Country of origin: China per one review; another listing says \"Imp",
+          "confidence": "high",
+          "sources": [
+            {
+              "title": "Hydro Flask 32oz Wide Mouth Water Bottle",
+              "url": "https://www.evo.com/products/167434-hydro-flask-32oz-wide-mouth-water-bottle"
+            },
+            {
+              "title": "Hydro Flask 32oz Wide Mouth Flask , Up to 25% Off — CampSaver",
+              "url": "https://www.campsaver.com/hydro-flask-wide-mouth-32-oz.html"
+            },
+            {
+              "title": "Hydro Flask 32 oz. Wide Mouth Bottle",
+              "url": "https://www.dickssportinggoods.com/p/hydro-flask-wide-mouth-32-ozbottle-19hflu32zwdmthxxxhyd/19hflu32zwdmthxxxhyd?sku=20463125"
+            },
+            {
+              "title": "Hydro Flask 32 oz Wide Mouth Water Bottle Review",
+              "url": "https://www.packhacker.com/travel-gear/hydro-flask/32-oz-wide-mouth-water-bottle/"
+            }
+          ]
+        }
+      ],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 18.5
+    },
+    {
+      "product": "Dyson V15 Detect",
+      "code": "8508.11.00",
+      "why": "product name only",
+      "set": "hard",
+      "got": "8508.11.00",
+      "path": [
+        "Vacuum cleaners; parts thereof",
+        "With self-contained electric motor",
+        "Of a power not exceeding 1,500 W and having a dust bag or other receptacle capacity not exceeding 20 l"
+      ],
+      "asked": [],
+      "toolCalls": 5,
+      "steps": [
+        "Read the shipment",
+        "Looked up \"Dyson V15 Detect\" on the web",
+        "Searched the schedule for \"electric vacuum cleaner cordless stick with rechargeable battery and motor, household use\"",
+        "Opened heading 8508",
+        "Went into \"With self-contained electric motor\"",
+        "Settled on 8508.11.00",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "9031.49.70",
+      "reasoning": "The lookup identifies the Dyson V15 Detect as a cordless stick vacuum cleaner with a self-contained electric motor, so it falls in heading 8508 (vacuum cleaners), not the general appliance heading 8509. Within 8508 with a self-contained motor, the line 8508.11 applies because the power is under 1,500 W and the bagless dust bin (about 0.77 L, a receptacle) is under 20 L.",
+      "assumed": [
+        "The motor's electrical wattage was not stated; the lookup gave only suction (240 air watts, which is not electrical input). I took the battery-powered motor to be under 1,500 W, which a 25.2 V, 3,600 mAh battery pack supports. If the motor were 1,500 W or more, the line would be 8508.19.00.00 (Other), with the same rate of Free."
+      ],
+      "lookups": [
+        {
+          "query": "Dyson V15 Detect",
+          "found": true,
+          "name": "Dyson V15 Detect cordless vacuum (Absolute / Yellow-Nickel variants)",
+          "brand": "Dyson",
+          "what_it_is": "Cordless stick vacuum cleaner with a bagless dust bin. It converts to a handheld unit and has a powered cleaner head.",
+          "materials": "Not stated in the results. One listing says it is made from materials chosen for durability and light weight, without naming them.",
+          "made_for": "not applicable",
+          "other_facts": "Cordless and battery-powered, with a removable lithium-ion battery (25.2 V, 3600 mAh, reported in one review). Charge time 4.5 hours. Suction rated 240 air watts (one review says 230 AW). Dust bin about 0.77 L (0.2 gal). Bagless. Weight about 3.1 kg (6.8 lb). Includes a motorized cleaner head and a ",
+          "confidence": "high",
+          "sources": [
+            {
+              "title": "Dyson V15 Detect Cordless Vacuum with LCD Screen",
+              "url": "https://www.abt.com/Dyson-V15-Detect-Cordless-Vacuum-62641701/p/243963.html"
+            },
+            {
+              "title": "Dyson V15 Detect™ Absolute cordless vacuum",
+              "url": "https://www.dyson.co.uk/vacuum-cleaners/cordless/v15/detect-yellow-nickel"
+            },
+            {
+              "title": "Dyson V15 Detect vacuum (Yellow/Iron)",
+              "url": "https://www.dyson.com/vacuum-cleaners/cordless/v15/detect-yellow"
+            },
+            {
+              "title": "Dyson V15 Detect™ Absolute cordless vacuum + Car cleaning kit",
+              "url": "https://www.dyson.com/vacuum-cleaners/cordless/v15/absolute-car-cleaning-kit"
+            }
+          ]
+        }
+      ],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 17.5
+    },
+    {
+      "product": "an electric toothbrush",
+      "code": "8509.80.50",
+      "why": "sits between brushes and electric appliances",
+      "set": "hard",
+      "got": "8509.80.50",
+      "path": [
+        "Electromechanical domestic appliances, with self-contained electric motor, other than vacuum cleaners of heading 8508; parts thereof",
+        "Other appliances",
+        "Other"
+      ],
+      "asked": [],
+      "toolCalls": 4,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"electric toothbrush with self-contained motor, electromechanical domestic appliance\"",
+        "Opened heading 8509",
+        "Went into \"Other appliances\"",
+        "Settled on 8509.80.50",
+        "Worked out the duty at 4.2%"
+      ],
+      "error": null,
+      "searched": "8509.80.10",
+      "reasoning": "An electric toothbrush is a domestic appliance with its own electric motor, so it falls in heading 8509 (electromechanical domestic appliances with self-contained electric motor), not the manual toothbrushes of 9603.21, which have no motor. Under 8509.80 \"Other appliances\", it is neither a floor polisher nor a kitchen waste disposer, so it falls to 8509.80.50 \"Other\".",
+      "assumed": [
+        "The goods were given only as an electric toothbrush. I took it as a standard domestic electric toothbrush for personal oral hygiene, not a dental-professional or industrial device. I did not check whether it is sold as a set with replacement heads, which would not change the heading."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 14.4
+    },
+    {
+      "product": "LEGO 10497 Galaxy Explorer",
+      "code": "9503.00.00",
+      "why": "product name and set number only",
+      "set": "hard",
+      "got": "9503.00.00",
+      "path": [
+        "Tricycles, scooters, pedal cars and similar wheeled toys; dollsʼ carriages; dolls, other toys; reduced-scale (“scaleˮ) models and similar recreational models, working or not; puzzles of all kinds; parts and accessories thereof"
+      ],
+      "asked": [],
+      "toolCalls": 5,
+      "steps": [
+        "Read the shipment",
+        "Looked up \"LEGO 10497 Galaxy Explorer\" on the web",
+        "Searched the schedule for \"plastic construction building brick toy set\"",
+        "Searched the schedule for \"toys; construction sets and constructional toys; reduced-size models\"",
+        "Opened heading 9503",
+        "Settled on 9503.00.00",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "8714.93.35",
+      "reasoning": "The product is a LEGO Icons construction set of plastic building bricks that builds a spaceship, rover, robot and minifigures. Heading 9503 covers other toys, construction sets and reduced-scale models; the schedule has one tariff line under it, 9503.00.00, so no further choice arises. Heading 9503 was chosen over the plastics builders' ware heading 3925 because the goods are a toy construction set, not a building material.",
+      "assumed": [
+        "The product lookup had low confidence. I took it to be the LEGO 10497 Galaxy Explorer construction kit as described. I did not confirm the materials of the minifigures or other small parts, which the sources did not break down. Those parts are still within the same toy line. The sale as an adult display model does not change the heading, since the goods remain a construction toy."
+      ],
+      "lookups": [
+        {
+          "query": "LEGO 10497 Galaxy Explorer",
+          "found": true,
+          "name": "LEGO Icons 10497 Galaxy Explorer (Galaxy Explorer set 10497-1)",
+          "brand": "LEGO",
+          "what_it_is": "Construction toy: a plastic building-brick model kit of a spaceship with a surface rover, robot and astronaut minifigures, sold as an adult display model",
+          "materials": "Plastic LEGO building bricks. The sources do not break down the minifigure or other part materials.",
+          "made_for": "not applicable",
+          "other_facts": "",
+          "confidence": "low",
+          "sources": [
+            {
+              "title": "LEGO Icons: 10497 Galaxy Explorer",
+              "url": "https://www.ebay.com/itm/167834664398"
+            },
+            {
+              "title": "LEGO Galaxy Explorer Set 10497 - US",
+              "url": "https://stockx.com/lego-galaxy-explorer-set-10497"
+            },
+            {
+              "title": "LEGO Galaxy Explorer Set 10497",
+              "url": "https://www.brickowl.com/us/catalog/lego-galaxy-explorer-set-10497"
+            },
+            {
+              "title": "10497 Galaxy Explorer",
+              "url": "https://brickipedia.fandom.com/wiki/10497_Galaxy_Explorer"
+            }
+          ]
+        }
+      ],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 21.7
+    },
+    {
+      "product": "Apple AirPods Pro 2",
+      "code": "8518.30.20",
+      "why": "product name only",
+      "set": "hard",
+      "got": "8518.30.20",
+      "path": [
+        "Microphones and stands therefor; loudspeakers, whether or not mounted in their enclosures; headphones and earphones, whether or not combined with a microphone, and sets consisting of a microphone and one or more loudspeakers; audio-frequency electric amplifiers; electric sound amplifier sets; parts thereof",
+        "Headphones and earphones, whether or not combined with a microphone, and sets consisting of a microphone and one or more loudspeakers",
+        "Other"
+      ],
+      "asked": [],
+      "toolCalls": 5,
+      "steps": [
+        "Read the shipment",
+        "Looked up \"Apple AirPods Pro 2\" on the web",
+        "Searched the schedule for \"wireless in-ear earphones with microphone, rechargeable charging case\"",
+        "Opened heading 8518",
+        "Went into \"Headphones and earphones, whether or not combined with a microphone, and sets consisting of a microphone and one or more loudspeakers\"",
+        "Settled on 8518.30.20",
+        "Worked out the duty at Free"
+      ],
+      "error": null,
+      "searched": "9620.00.70",
+      "reasoning": "The AirPods Pro 2 are wireless in-ear earphones with a microphone and a rechargeable charging case, so they fall under heading 8518 (headphones and earphones, whether or not combined with a microphone). Within 8518.30 the only other option is line telephone handsets, which these are not, so the \"Other\" line 8518.30.20.00 applies.",
+      "assumed": [
+        "The product was identified from a web lookup of the brand name, not from the user's own description. Its materials were not established beyond recycled content, but that does not change the heading, since the goods are earphones either way."
+      ],
+      "lookups": [
+        {
+          "query": "Apple AirPods Pro 2",
+          "found": true,
+          "name": "AirPods Pro 2 with MagSafe Charging Case (USB-C)",
+          "brand": "Apple",
+          "what_it_is": "Wireless in-ear earphones (earbuds) with a rechargeable charging case. The case has a speaker and lanyard loop.",
+          "materials": "Specifications name only recycled content: recycled gold in printed circuit board plating, recycled rare earth elements in magnets, recycled aluminum in the case hinge, recycled tin in solder, and 35% or more recycled plastic in multiple components. The base materials of the housing and earbuds are ",
+          "made_for": "unisex",
+          "other_facts": "",
+          "confidence": "high",
+          "sources": [
+            {
+              "title": "AirPods Pro 2 - Technical Specifications - Apple (BH)",
+              "url": "https://www.apple.com/bh/airpods-pro/specs/"
+            },
+            {
+              "title": "AirPods Pro 2 - Tech Specs - Apple Support (CA)",
+              "url": "https://support.apple.com/en-ca/111851"
+            },
+            {
+              "title": "AirPods Pro 2 - Tech Specs - Apple Support (IN)",
+              "url": "https://support.apple.com/en-in/111851"
+            },
+            {
+              "title": "AirPods Pro 2 with MagSafe Case (USB‑C) - Tech Specs",
+              "url": "https://support.apple.com/en-my/111834"
+            }
+          ]
+        }
+      ],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 18.7
+    },
+    {
+      "product": "a men's down puffer jacket",
+      "code": "6201.40.55",
+      "why": "a note defines recreational performance outerwear; the line depends on the filling",
+      "facts": "Woven nylon shell, filled with 80 percent down, not water resistant, not knitted.",
+      "set": "hard",
+      "got": "6201.40.55",
+      "path": [
+        "Men's or boys' overcoats, carcoats, capes, cloaks, anoraks (including ski jackets), windbreakers and similar articles (including padded, sleeveless jackets), other than those of heading 6203",
+        "Of man-made fibers",
+        "Anoraks (including ski-jackets), windbreakers and similar articles (including padded, sleeveless jackets)",
+        "Other",
+        "Containing 15 percent or more by weight of down and waterfowl plumage and of which down comprises 35 percent or more by weight; containing 10 percent or more by weight of down"
+      ],
+      "asked": [],
+      "toolCalls": 7,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"men's down-filled padded jacket anorak windbreaker outerwear\"",
+        "Opened heading 6201",
+        "Went into \"Of man-made fibers\"",
+        "Went into \"Anoraks (including ski-jackets), windbreakers and similar articles (including padded, sleeveless jackets)\"",
+        "Went into \"Recreational performance outerwear\"",
+        "Went into \"Other\"",
+        "Settled on 6201.40.55",
+        "Worked out the duty at 4.4%"
+      ],
+      "error": null,
+      "searched": "6201.40.55",
+      "reasoning": "A men's down puffer is a padded windbreaker-type jacket, so it falls in heading 6201 (men's anoraks, windbreakers and similar articles, including padded jackets). Taking the man-made fibers branch (typical nylon shell) and the anorak/windbreaker group, the down-content line 6201.40.55 applies under \"Other\" because the jacket contains down well above the 15% and 35% thresholds, and it is not shown to be recreational performance outerwear.",
+      "assumed": [
+        "(1) Shell material: not given; taken as man-made fibers (typical nylon shell), so the cotton, wool and other-fiber branches of 6201 were not used. If the shell were cotton, the line would be under 6201.30; if wool, under 6201.20. (2) Knit or woven: not given; taken as woven, since puffer jackets are normally woven. If knitted, the goods would fall under heading 6101 instead. (3) Intended use: not given; taken as ordinary wear, not recreational performance outerwear (such as ski or snowboard wear). If it were recreational performance outerwear, the line would be 6201.40.25 instead, which carries the same rate of 4.4%."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "seconds": 20.1
+    },
+    {
+      "product": "a silicone phone case",
+      "code": "3926.90.99",
+      "why": "sits between plastic articles and cases carried in the pocket; rests on customs rulings",
+      "facts": "A fitted shell that snaps onto the back of the phone, with no flap or closure.",
+      "set": "hard",
+      "got": "3926.90.99",
+      "path": [
+        "Other articles of plastics and articles of other materials of headings 3901 to 3914",
+        "Other",
+        "Other"
+      ],
+      "asked": [],
+      "toolCalls": 6,
+      "steps": [
+        "Read the shipment",
+        "Searched the schedule for \"silicone protective case for mobile phone\"",
+        "Searched the schedule for \"articles of silicone elastomer, cover or case, not of rubber\"",
+        "Searched the schedule for \"other articles of plastics, mobile phone cover or case\"",
+        "Opened heading 3926",
+        "Went into \"Other\"",
+        "Settled on 3926.90.99",
+        "Worked out the duty at 5.3%"
+      ],
+      "error": null,
+      "searched": "3910.00.00",
+      "reasoning": "A silicone phone case is a protective cover for a phone, not a travel container, so heading 4202 (cases and containers) does not fit. Under heading 3926 (other articles of plastics), none of the named options under 3926.90 (buckets, pacifiers, handles, seals, photo albums and so on) covers a phone case, so it falls to 3926.90.99 \"Other\".",
+      "assumed": [
+        "Taken from the description alone: the case is a protective cover for a mobile phone, made wholly of silicone, and is not a bag or travel container. Silicone was treated as a plastic-type material in chapter 39 for this purpose. If the case were classed as a container of plastic sheeting under heading 4202 instead, the classification would change."
+      ],
+      "lookups": [],
+      "agent": {
+        "line": true,
+        "subheading": true,
+        "heading": true
+      },
+      "search": {
+        "line": false,
+        "subheading": false,
+        "heading": false
+      },
+      "seconds": 18.6
+    }
+  ]
+}

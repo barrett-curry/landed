@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landed · US tariff classification and landed cost</title>
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem('landed-theme') || 'light' } catch (error) {}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=DM+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="#agent"><span class="wordmark">Landed</span><span class="mark">US</span></a>
+      <nav aria-label="Pages">
+        <button class="tab active" data-view="agent">Estimate</button>
+        <button class="tab" data-view="store">Store</button>
+        <button class="tab" data-view="search">Search</button>
+        <button class="tab" data-view="browse">Browse</button>
+        <button class="tab" data-view="estimate">Calculator</button>
+        <span class="nav-gap"></span>
+        <button class="tab quiet" data-view="results">Report</button>
+        <button class="tab quiet" data-view="api">API</button>
+      </nav>
+      <button type="button" id="theme-toggle" class="theme" aria-pressed="false">Dark mode</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="view-agent" class="view">
+      <div class="intro">
+        <h1>Classify a product and estimate its US landed cost</h1>
+        <p class="lede">Enter a product description or a model number, or add a photo of the product. Add the country where the product was made and the value of the shipment if you know them. Landed finds the US tariff classification, calculates the duty and fees, and shows each step it took to get there.</p>
+      </div>
+
+      <form id="agent-form" class="form">
+        <label class="cell cell-wide"><span class="box-label"><b>1</b> Product description, model number or photo</span>
+          <textarea id="agent-message" rows="2" placeholder="For example: men's leather hiking boots with rubber soles" required></textarea></label>
+        <label class="cell"><span class="box-label"><b>2</b> Country of origin</span>
+          <select id="agent-origin"></select></label>
+        <label class="cell"><span class="box-label"><b>3</b> Shipment value (USD)</span>
+          <input type="number" id="agent-value" placeholder="0.00" min="0.01" step="0.01"></label>
+        <label class="cell"><span class="box-label"><b>4</b> Mode of transport</span>
+          <select id="agent-mode">
+            <option value="">Not stated</option>
+            <option value="air">Air</option>
+            <option value="ocean">Ocean</option>
+            <option value="truck">Truck</option>
+            <option value="rail">Rail</option>
+          </select></label>
+        <button type="submit" class="cell cell-go">Estimate <kbd>Enter</kbd></button>
+        <div class="cell cell-wide cell-foot">
+          <span class="photo">
+            <input type="file" id="agent-photo" accept="image/*" hidden>
+            <button type="button" class="link" id="agent-photo-pick">Add a photo</button>
+            <span id="agent-photo-chip" class="photo-chip" hidden><img id="agent-photo-thumb" alt="The photo you added"><button type="button" class="link" id="agent-photo-clear">Remove photo</button></span>
+          </span>
+          <label class="check"><input type="checkbox" id="agent-ask" checked> Ask me when a fact is missing</label>
+          <details class="options">
+            <summary>Run options</summary>
+            <div class="options-body">
+              <label>Reasoning model <select id="agent-provider"><option value="anthropic">Claude</option><option value="cluster">Cluster model</option></select></label>
+              <label>Search model <select id="agent-search"><option value="local">Local model</option><option value="cluster">Cluster model</option></select></label>
+              <label class="check"><input type="checkbox" id="agent-lookup" checked> Look up model numbers on the web</label>
+            </div>
+          </details>
+        </div>
+      </form>
+
+      <p class="examples">Examples:
+        <button type="button" class="example">men's leather hiking boots</button>
+        <button type="button" class="example">AQ3366-601</button>
+        <button type="button" class="example">natural honey from Argentina worth $3,000</button>
+        <button type="button" class="example">a frozen pepperoni pizza</button>
+      </p>
+
+      <div id="agent-shipment" class="shipment" hidden></div>
+      <p id="agent-status" class="status"></p>
+
+      <h2 class="sr-only">Estimate</h2>
+      <div class="workspace">
+        <div class="workspace-main">
+          <div id="agent-question"></div>
+          <div id="agent-result"></div>
+          <form id="agent-followup" class="bar whatif" hidden>
+            <label for="agent-change">What if</label>
+            <input type="text" id="agent-change" placeholder="they were made in Vietnam?" autocomplete="off" required>
+            <button type="submit">Recalculate</button>
+          </form>
+        </div>
+        <aside class="workspace-side">
+          <div id="agent-graph"></div>
+          <div id="agent-work"></div>
+        </aside>
+      </div>
+
+      <div class="idle">
+        <h2 class="rule-title">How Landed classifies a product</h2>
+        <ol class="method">
+          <li><h3>Search the schedule</h3><p>Landed searches all 11,414 US tariff lines for headings that match the product. Search only suggests where to look.</p></li>
+          <li><h3>Walk down the heading</h3><p>It opens the best heading and moves down one level at a time, comparing only the options at that level. It names the rule of interpretation each choice rests on.</p></li>
+          <li><h3>Read the chapter notes</h3><p>It reads the legal notes for the chapter, which define terms such as "sports footwear".</p></li>
+          <li><h3>Ask or look up missing facts</h3><p>It asks you when the classification depends on a fact you did not give. It looks up model numbers on the web and lists its sources. Given a photo, it describes what the photo shows and works from that.</p></li>
+          <li><h3>Calculate duty and fees</h3><p>It applies the duty rate, the Merchandise Processing Fee and the Harbor Maintenance Fee. This step is ordinary code with unit tests.</p></li>
+        </ol>
+        <p class="proof">In testing, Landed chose the correct tariff line for 46 or 47 of 48 everyday products with nobody answering its questions. The top search result alone was correct for 21 to 28. <button type="button" class="link" data-goto="results">Read the report.</button></p>
+      </div>
+    </section>
+
+    <section id="view-store" class="view" hidden>
+      <div class="view-head"><h1>Quote duty at checkout</h1><p class="lede">This page shows how Landed would run in an online store. Each product is classified once, when it is added to the catalog. That step uses the agent and takes several seconds. The checkout then calculates duty from the saved tariff line with ordinary code, so a quote takes a few milliseconds.</p></div>
+      <div class="store">
+        <div>
+          <h2 class="rule-title first">Catalog <span>The merchant adds products here.</span></h2>
+          <form id="catalog-form" class="form">
+            <label class="cell cell-wide"><span class="box-label"><b>1</b> Product name or model number</span>
+              <input type="text" id="catalog-name" placeholder="For example: AQ3366-601" autocomplete="off" required></label>
+            <label class="cell"><span class="box-label"><b>2</b> Origin</span>
+              <select id="catalog-origin" required></select></label>
+            <label class="cell"><span class="box-label"><b>3</b> Unit price (USD)</span>
+              <input type="number" id="catalog-price" placeholder="0.00" min="0.01" step="0.01" required></label>
+            <label class="cell"><span class="box-label"><b>4</b> Unit weight (kg)</span>
+              <input type="number" id="catalog-kg" placeholder="Optional" min="0" step="any"></label>
+            <button type="submit" class="cell cell-go">Add</button>
+          </form>
+          <p class="examples">To try it quickly, <button type="button" class="example flush" id="catalog-sample">add five sample products</button>.</p>
+          <p id="catalog-status" class="status"></p>
+          <table class="sheet" id="catalog-table"></table>
+        </div>
+        <div>
+          <h2 class="rule-title first">Checkout <span>The shopper sees this.</span></h2>
+          <div id="cart"></div>
+        </div>
+      </div>
+      <h2 class="rule-title">API calls made by this page <span>Everything above comes from these endpoints. Select a call to see what was sent and what came back.</span></h2>
+      <div id="calls"><p class="empty">No calls yet.</p></div>
+    </section>
+
+    <section id="view-search" class="view" hidden>
+      <div class="view-head"><h1>Search the tariff schedule</h1><p class="lede">Search the US tariff lines by meaning. These are the same results the agent uses as suggestions.</p></div>
+      <form id="search-form" class="bar">
+        <input type="text" id="search-query" placeholder="Describe a product" autocomplete="off" required>
+        <select id="search-provider" title="Search model" aria-label="Search model">
+          <option value="local">Local model</option>
+          <option value="cluster">Cluster model</option>
+        </select>
+        <button type="submit">Search</button>
+      </form>
+      <p id="search-status" class="status"></p>
+      <ol id="search-results" class="results"></ol>
+    </section>
+
+    <section id="view-browse" class="view" hidden>
+      <div class="view-head"><h1>Browse the tariff schedule</h1><p class="lede">Enter a four digit heading to open it, then select an option to move down a level.</p></div>
+      <form id="browse-form" class="bar">
+        <input type="text" id="browse-heading" placeholder="6403" autocomplete="off" inputmode="numeric" required>
+        <button type="submit">Open</button>
+      </form>
+      <p id="browse-status" class="status"></p>
+      <nav id="browse-crumbs" class="crumbs" aria-label="Path to this row"></nav>
+      <div id="browse-node"></div>
+      <ol id="browse-options" class="results"></ol>
+    </section>
+
+    <section id="view-estimate" class="view" hidden>
+      <div class="view-head"><h1>Calculate duty for a tariff line</h1><p class="lede">Use this page when you already know the tariff line. It needs no model and responds in milliseconds.</p></div>
+      <form id="estimate-form" class="bar">
+        <input type="text" id="estimate-code" placeholder="6403.91.60" autocomplete="off" required>
+        <select id="estimate-origin" title="Country of origin" aria-label="Country of origin" required></select>
+        <input type="number" id="estimate-value" placeholder="Value (USD)" min="0.01" step="0.01" required>
+        <select id="estimate-mode" title="Mode of transport" aria-label="Mode of transport">
+          <option value="air">Air</option>
+          <option value="ocean">Ocean</option>
+          <option value="truck">Truck</option>
+          <option value="rail">Rail</option>
+        </select>
+        <button type="submit">Calculate</button>
+      </form>
+      <p id="estimate-status" class="status"></p>
+      <div id="estimate-result" class="narrow"></div>
+    </section>
+
+    <section id="view-api" class="view" hidden>
+      <div class="view-head"><h1>Classify a product with one API call</h1><p class="lede">Use this endpoint when your system cannot answer questions. Send a description or a model number. The response includes the tariff line, the assumptions Landed made, and any details it still needs to calculate duty.</p></div>
+      <div class="split">
+        <div class="code">
+          <div class="code-head"><span>Request</span><span>POST /api/classify</span><button type="button" class="copy" data-copy="#curl">Copy</button></div>
+<pre tabindex="0"><code id="curl">curl -X POST localhost:3000/api/classify \
+  -H 'content-type: application/json' \
+  -d '{
+    "description": "AQ3366-601",
+    "origin": "VN",
+    "value": 5000
+  }'</code></pre>
+        </div>
+        <div class="code">
+          <div class="code-head"><span>Response</span><span class="stamp small">200 OK</span></div>
+<pre tabindex="0"><code>{
+  "classified": true,
+  "code": "6403.91.60",
+  "path": ["Footwear ... uppers of leather",
+           "Other footwear", "Covering the ankle",
+           "Other", "Other", "For men, youths and boys"],
+  "reasoning": "... not sports footwear under Chapter 64
+                subheading note 1 ...",
+  "rules": [{ "rule": "GRI 1", "text": "The words ..." },
+            { "rule": "GRI 6", "text": "Subheadings ..." }],
+  "assumed": ["Welt construction was not established ..."],
+  "lookups": [{ "query": "AQ3366-601", "found": true,
+                "sources": [ ... ] }],
+  "review": [{ "kind": "assumed", "text": "Welt ..." },
+             { "kind": "web", "text": "Identified on ..." }],
+  "estimate": { "rate": { "text": "8.5%" }, "duty": 425, ... },
+  "needs": []
+}</code></pre>
+        </div>
+      </div>
+      <h2 class="rule-title">All endpoints</h2>
+      <table class="sheet routes">
+        <tbody>
+          <tr><td class="post">POST</td><td><code>/api/classify</code></td><td>Classifies a product in one call and reports its assumptions.</td></tr>
+          <tr><td class="post">POST</td><td><code>/api/agent/threads</code></td><td>Starts a conversation. The agent stops when it has a question.</td></tr>
+          <tr><td class="post">POST</td><td><code>/api/agent/threads/:id/answers</code></td><td>Answers the open question.</td></tr>
+          <tr><td class="post">POST</td><td><code>/api/agent/threads/:id/messages</code></td><td>Changes the shipment, such as the country, or claims a trade program.</td></tr>
+          <tr><td>GET</td><td><code>/api/agent/threads/:id</code></td><td>Returns a conversation as it stands. A finished estimate stays available after a restart.</td></tr>
+          <tr><td class="post">POST</td><td><code>/api/estimate</code></td><td>Calculates duty and fees for a known tariff line.</td></tr>
+          <tr><td>GET</td><td><code>/api/tariff/search?q=</code></td><td>Searches the tariff lines by meaning.</td></tr>
+          <tr><td>GET</td><td><code>/api/outline/heading/:heading</code></td><td>Returns a heading and the options one level below it.</td></tr>
+        </tbody>
+      </table>
+      <p class="proof">Add <code>?stream=1</code> to an agent endpoint to receive each step as a line of JSON while the agent works. To classify from a photo, send <code>"image": { "type": "image/jpeg", "data": "..." }</code> with the photo as base64, with or without a description.</p>
+    </section>
+
+    <section id="view-results" class="view" hidden>
+      <article id="report" class="report"><p class="empty">Loading the report.</p></article>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot-inner">
+      <span class="wordmark small">Landed</span>
+      <span>Landed uses the public USITC Harmonized Tariff Schedule. Estimates do not include additional tariffs or antidumping and countervailing duties. This is not customs advice.</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script src="agent.js"></script>
+  <script src="store.js"></script>
+  <script src="report.js"></script>
+</body>
+</html>

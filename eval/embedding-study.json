@@ -1,0 +1,656 @@
+{
+  "ranAt": "2026-12-13T17:33:28.589Z",
+  "products": [
+    {
+      "product": "men's leather hiking boots",
+      "code": "6403.91.60"
+    },
+    {
+      "product": "a smartphone",
+      "code": "8517.13.00"
+    },
+    {
+      "product": "a laptop computer",
+      "code": "8471.30.01"
+    },
+    {
+      "product": "a bag of roasted coffee beans",
+      "code": "0901.21.00"
+    },
+    {
+      "product": "a cotton t-shirt",
+      "code": "6109.10.00"
+    },
+    {
+      "product": "a leather handbag worth about 200 dollars",
+      "code": "4202.21.90"
+    },
+    {
+      "product": "sunglasses",
+      "code": "9004.10.00"
+    },
+    {
+      "product": "a ceramic coffee mug",
+      "code": "6912.00.44"
+    },
+    {
+      "product": "a portable phone charger power bank",
+      "code": "8507.60.00"
+    },
+    {
+      "product": "cotton bath towels",
+      "code": "6302.60.00"
+    },
+    {
+      "product": "a jar of honey",
+      "code": "0409.00.00"
+    },
+    {
+      "product": "a bag of frozen shrimp",
+      "code": "0306.17.00"
+    },
+    {
+      "product": "dry dog food",
+      "code": "2309.10.00"
+    },
+    {
+      "product": "a bottle of champagne",
+      "code": "2204.10.00"
+    },
+    {
+      "product": "LED light bulbs",
+      "code": "8539.52.00"
+    },
+    {
+      "product": "solar panels for a roof",
+      "code": "8541.43.00"
+    },
+    {
+      "product": "a microwave oven",
+      "code": "8516.50.00"
+    },
+    {
+      "product": "a hair dryer",
+      "code": "8516.31.00"
+    },
+    {
+      "product": "a soccer ball",
+      "code": "9506.62.40"
+    },
+    {
+      "product": "a set of golf clubs",
+      "code": "9506.31.00"
+    },
+    {
+      "product": "a nylon backpack",
+      "code": "4202.92.31"
+    },
+    {
+      "product": "lipstick",
+      "code": "3304.10.00"
+    },
+    {
+      "product": "a video game console",
+      "code": "9504.50.00"
+    },
+    {
+      "product": "a cotton sweater",
+      "code": "6110.20.20"
+    }
+  ],
+  "results": [
+    {
+      "model": "all-MiniLM-L6-v2",
+      "where": "laptop",
+      "dimensions": 384,
+      "megabytes": 18,
+      "embedSeconds": 91.6,
+      "perSecond": 125,
+      "cached": true,
+      "queryMs": 12,
+      "lineTop1": 12,
+      "lineTop5": 17,
+      "lineTop20": 21,
+      "mrr": 0.588,
+      "headingTop1": 13,
+      "headingTop3": 20,
+      "headingTop5": 21,
+      "lineRanks": [
+        8,
+        2,
+        1,
+        3,
+        null,
+        1,
+        1,
+        1,
+        5,
+        3,
+        1,
+        4,
+        1,
+        1,
+        1,
+        null,
+        7,
+        16,
+        1,
+        6,
+        1,
+        1,
+        1,
+        null
+      ],
+      "headingRanks": [
+        2,
+        1,
+        1,
+        2,
+        5,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        6,
+        3,
+        9,
+        1,
+        3,
+        1,
+        1,
+        1,
+        8
+      ],
+      "shorter": [
+        {
+          "dimensions": 256,
+          "megabytes": 12,
+          "lineTop1": 11,
+          "lineTop5": 15,
+          "lineTop20": 22,
+          "mrr": 0.552,
+          "headingTop1": 13,
+          "headingTop3": 19,
+          "headingTop5": 21
+        },
+        {
+          "dimensions": 128,
+          "megabytes": 6,
+          "lineTop1": 9,
+          "lineTop5": 14,
+          "lineTop20": 20,
+          "mrr": 0.491,
+          "headingTop1": 11,
+          "headingTop3": 20,
+          "headingTop5": 21
+        }
+      ]
+    },
+    {
+      "model": "EmbeddingGemma-2",
+      "where": "cluster",
+      "dimensions": 768,
+      "megabytes": 35,
+      "embedSeconds": 47,
+      "perSecond": 243,
+      "cached": true,
+      "queryMs": 35,
+      "lineTop1": 10,
+      "lineTop5": 11,
+      "lineTop20": 17,
+      "mrr": 0.466,
+      "headingTop1": 11,
+      "headingTop3": 17,
+      "headingTop5": 19,
+      "lineRanks": [
+        14,
+        1,
+        1,
+        7,
+        null,
+        1,
+        1,
+        1,
+        null,
+        7,
+        1,
+        14,
+        1,
+        6,
+        null,
+        null,
+        null,
+        1,
+        1,
+        1,
+        null,
+        11,
+        2,
+        null
+      ],
+      "headingRanks": [
+        2,
+        1,
+        1,
+        4,
+        null,
+        1,
+        1,
+        1,
+        6,
+        1,
+        1,
+        3,
+        1,
+        3,
+        2,
+        null,
+        5,
+        1,
+        1,
+        1,
+        7,
+        9,
+        2,
+        3
+      ],
+      "shorter": [
+        {
+          "dimensions": 512,
+          "megabytes": 23,
+          "lineTop1": 8,
+          "lineTop5": 13,
+          "lineTop20": 17,
+          "mrr": 0.435,
+          "headingTop1": 11,
+          "headingTop3": 18,
+          "headingTop5": 19
+        },
+        {
+          "dimensions": 256,
+          "megabytes": 12,
+          "lineTop1": 7,
+          "lineTop5": 11,
+          "lineTop20": 15,
+          "mrr": 0.372,
+          "headingTop1": 10,
+          "headingTop3": 16,
+          "headingTop5": 18
+        },
+        {
+          "dimensions": 128,
+          "megabytes": 6,
+          "lineTop1": 6,
+          "lineTop5": 9,
+          "lineTop20": 10,
+          "mrr": 0.297,
+          "headingTop1": 8,
+          "headingTop3": 15,
+          "headingTop5": 16
+        }
+      ]
+    },
+    {
+      "model": "Qwen3-Embedding-0.6B",
+      "where": "cluster",
+      "dimensions": 1024,
+      "megabytes": 47,
+      "embedSeconds": 46.2,
+      "perSecond": 247,
+      "cached": true,
+      "queryMs": 27,
+      "lineTop1": 9,
+      "lineTop5": 14,
+      "lineTop20": 16,
+      "mrr": 0.467,
+      "headingTop1": 11,
+      "headingTop3": 16,
+      "headingTop5": 18,
+      "lineRanks": [
+        null,
+        2,
+        null,
+        null,
+        2,
+        10,
+        1,
+        1,
+        null,
+        1,
+        1,
+        null,
+        1,
+        3,
+        null,
+        null,
+        5,
+        1,
+        1,
+        1,
+        14,
+        2,
+        1,
+        null
+      ],
+      "headingRanks": [
+        4,
+        2,
+        null,
+        null,
+        2,
+        3,
+        1,
+        1,
+        5,
+        1,
+        1,
+        null,
+        1,
+        2,
+        1,
+        null,
+        2,
+        1,
+        1,
+        1,
+        11,
+        1,
+        1,
+        7
+      ],
+      "shorter": [
+        {
+          "dimensions": 512,
+          "megabytes": 23,
+          "lineTop1": 7,
+          "lineTop5": 12,
+          "lineTop20": 17,
+          "mrr": 0.394,
+          "headingTop1": 9,
+          "headingTop3": 15,
+          "headingTop5": 18
+        },
+        {
+          "dimensions": 256,
+          "megabytes": 12,
+          "lineTop1": 6,
+          "lineTop5": 12,
+          "lineTop20": 17,
+          "mrr": 0.344,
+          "headingTop1": 9,
+          "headingTop3": 17,
+          "headingTop5": 19
+        },
+        {
+          "dimensions": 128,
+          "megabytes": 6,
+          "lineTop1": 6,
+          "lineTop5": 10,
+          "lineTop20": 15,
+          "mrr": 0.332,
+          "headingTop1": 9,
+          "headingTop3": 15,
+          "headingTop5": 16
+        }
+      ]
+    },
+    {
+      "model": "Qwen3-Embedding-4B",
+      "where": "cluster",
+      "dimensions": 2560,
+      "megabytes": 117,
+      "embedSeconds": 129.7,
+      "perSecond": 88,
+      "cached": true,
+      "queryMs": 56,
+      "lineTop1": 11,
+      "lineTop5": 17,
+      "lineTop20": 21,
+      "mrr": 0.542,
+      "headingTop1": 14,
+      "headingTop3": 22,
+      "headingTop5": 22,
+      "lineRanks": [
+        null,
+        1,
+        1,
+        19,
+        5,
+        2,
+        1,
+        1,
+        null,
+        9,
+        null,
+        4,
+        1,
+        14,
+        4,
+        6,
+        1,
+        1,
+        1,
+        1,
+        5,
+        1,
+        1,
+        5
+      ],
+      "headingRanks": [
+        2,
+        1,
+        1,
+        2,
+        3,
+        1,
+        1,
+        1,
+        6,
+        1,
+        null,
+        2,
+        1,
+        2,
+        2,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "shorter": [
+        {
+          "dimensions": 2048,
+          "megabytes": 94,
+          "lineTop1": 10,
+          "lineTop5": 16,
+          "lineTop20": 21,
+          "mrr": 0.519,
+          "headingTop1": 13,
+          "headingTop3": 22,
+          "headingTop5": 23
+        },
+        {
+          "dimensions": 1024,
+          "megabytes": 47,
+          "lineTop1": 9,
+          "lineTop5": 17,
+          "lineTop20": 20,
+          "mrr": 0.49,
+          "headingTop1": 13,
+          "headingTop3": 22,
+          "headingTop5": 22
+        },
+        {
+          "dimensions": 512,
+          "megabytes": 23,
+          "lineTop1": 8,
+          "lineTop5": 12,
+          "lineTop20": 21,
+          "mrr": 0.436,
+          "headingTop1": 13,
+          "headingTop3": 19,
+          "headingTop5": 22
+        },
+        {
+          "dimensions": 256,
+          "megabytes": 12,
+          "lineTop1": 7,
+          "lineTop5": 13,
+          "lineTop20": 19,
+          "mrr": 0.42,
+          "headingTop1": 10,
+          "headingTop3": 19,
+          "headingTop5": 21
+        },
+        {
+          "dimensions": 128,
+          "megabytes": 6,
+          "lineTop1": 4,
+          "lineTop5": 12,
+          "lineTop20": 17,
+          "mrr": 0.311,
+          "headingTop1": 8,
+          "headingTop3": 17,
+          "headingTop5": 18
+        }
+      ]
+    },
+    {
+      "model": "Qwen3-Embedding-8B",
+      "where": "cluster",
+      "dimensions": 4096,
+      "megabytes": 187,
+      "embedSeconds": 191.3,
+      "perSecond": 60,
+      "cached": true,
+      "queryMs": 69,
+      "lineTop1": 15,
+      "lineTop5": 22,
+      "lineTop20": 24,
+      "mrr": 0.742,
+      "headingTop1": 20,
+      "headingTop3": 24,
+      "headingTop5": 24,
+      "lineRanks": [
+        11,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        3,
+        3,
+        3,
+        1,
+        3,
+        1,
+        1,
+        7,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "headingRanks": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "shorter": [
+        {
+          "dimensions": 2048,
+          "megabytes": 94,
+          "lineTop1": 15,
+          "lineTop5": 21,
+          "lineTop20": 24,
+          "mrr": 0.735,
+          "headingTop1": 20,
+          "headingTop3": 24,
+          "headingTop5": 24
+        },
+        {
+          "dimensions": 1024,
+          "megabytes": 47,
+          "lineTop1": 15,
+          "lineTop5": 20,
+          "lineTop20": 23,
+          "mrr": 0.718,
+          "headingTop1": 20,
+          "headingTop3": 24,
+          "headingTop5": 24
+        },
+        {
+          "dimensions": 512,
+          "megabytes": 23,
+          "lineTop1": 14,
+          "lineTop5": 20,
+          "lineTop20": 23,
+          "mrr": 0.698,
+          "headingTop1": 20,
+          "headingTop3": 23,
+          "headingTop5": 24
+        },
+        {
+          "dimensions": 256,
+          "megabytes": 12,
+          "lineTop1": 14,
+          "lineTop5": 19,
+          "lineTop20": 22,
+          "mrr": 0.69,
+          "headingTop1": 20,
+          "headingTop3": 23,
+          "headingTop5": 23
+        },
+        {
+          "dimensions": 128,
+          "megabytes": 6,
+          "lineTop1": 12,
+          "lineTop5": 19,
+          "lineTop20": 23,
+          "mrr": 0.629,
+          "headingTop1": 19,
+          "headingTop3": 23,
+          "headingTop5": 23
+        }
+      ]
+    }
+  ]
+}

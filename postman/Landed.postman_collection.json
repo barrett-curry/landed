@@ -1,0 +1,688 @@
+{
+  "info": {
+    "name": "Landed",
+    "description": "Every endpoint of the Landed server. Run the folders top to bottom. Requests that start a thread or add a product save its id for the requests after them.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    },
+    {
+      "key": "thread",
+      "value": ""
+    },
+    {
+      "key": "product",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "One call",
+      "item": [
+        {
+          "name": "Classify a model number",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/classify",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "classify"
+              ]
+            },
+            "description": "Classifies with nobody to ask. Looks the model number up on the web, reports what it assumed, and lists what it still needs.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"description\": \"AQ3366-601\",\n  \"origin\": \"VN\",\n  \"value\": 5000\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('classified', () => pm.expect(pm.response.json().classified).to.eql(true))"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Classify with no country or value",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/classify",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "classify"
+              ]
+            },
+            "description": "Returns the tariff line and a needs list in place of a duty.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"description\": \"a frozen pepperoni pizza\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Conversation",
+      "item": [
+        {
+          "name": "1 Start: a product with nothing else",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/agent/threads",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "agent",
+                "threads"
+              ]
+            },
+            "description": "Stops to ask for the country and the value.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"men's leather hiking boots\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const body = pm.response.json()",
+                  "pm.collectionVariables.set('thread', body.thread)",
+                  "pm.test('has a status', () => pm.expect(body.status).to.be.oneOf(['question', 'done']))"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "2 Answer: country and value",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/agent/threads/{{thread}}/answers",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "agent",
+                "threads",
+                "{{thread}}",
+                "answers"
+              ]
+            },
+            "description": "The agent classifies. It may stop again with a question about the product.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"answers\": {\n    \"origin\": \"MX\",\n    \"value\": 10000\n  }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "3 Answer: a question about the product",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/agent/threads/{{thread}}/answers",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "agent",
+                "threads",
+                "{{thread}}",
+                "answers"
+              ]
+            },
+            "description": "Send this only if the last reply had status question. Returns 409 otherwise.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"answers\": {\n    \"answer\": \"Not sure\"\n  }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "4 Follow up: change the country",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/agent/threads/{{thread}}/messages",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "agent",
+                "threads",
+                "{{thread}}",
+                "messages"
+              ]
+            },
+            "description": "Reprices without classifying again.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"What if they were made in Vietnam?\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "5 Follow up: claim a trade program",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/agent/threads/{{thread}}/messages",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "agent",
+                "threads",
+                "{{thread}}",
+                "messages"
+              ]
+            },
+            "description": "Claims the USMCA rate.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"origin\": \"MX\",\n  \"claims\": {\n    \"S\": true\n  }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "6 Where the thread stands",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/agent/threads/{{thread}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "agent",
+                "threads",
+                "{{thread}}"
+              ]
+            },
+            "description": ""
+          }
+        },
+        {
+          "name": "Start, streaming each step",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/agent/threads?stream=1",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "agent",
+                "threads"
+              ],
+              "query": [
+                {
+                  "key": "stream",
+                  "value": "1"
+                }
+              ]
+            },
+            "description": "The reply is one line of JSON per event: steps, graph nodes, then the result.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"natural honey from Argentina worth $3,000\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Duty for a known line",
+      "item": [
+        {
+          "name": "Estimate: a rate by weight",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/estimate",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "estimate"
+              ]
+            },
+            "description": "",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"code\": \"0409.00.00\",\n  \"origin\": \"AR\",\n  \"value\": 3000,\n  \"mode\": \"ocean\",\n  \"measures\": {\n    \"kg\": 1200\n  }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Estimate: asks for what it needs",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/estimate",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "estimate"
+              ]
+            },
+            "description": "Returns questions in place of a duty.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"code\": \"0409.00.00\",\n  \"origin\": \"AR\",\n  \"value\": 3000\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Store",
+      "item": [
+        {
+          "name": "Add a product",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/catalog",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "catalog"
+              ]
+            },
+            "description": "Returns at once with status classifying. The agent classifies it in the background.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Hydro Flask 32 oz Wide Mouth\",\n  \"origin\": \"CN\",\n  \"price\": 45\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.collectionVariables.set('product', pm.response.json().id)",
+                  "pm.test('created', () => pm.response.to.have.status(201))"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "List products",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/catalog",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "catalog"
+              ]
+            },
+            "description": "Repeat until the product shows status classified."
+          }
+        },
+        {
+          "name": "Quote a cart",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/quote",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "quote"
+              ]
+            },
+            "description": "No model is called. ms is the time the server took.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"mode\": \"air\",\n  \"items\": [\n    {\n      \"id\": \"{{product}}\",\n      \"quantity\": 3\n    }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('answers quickly', () => pm.expect(pm.response.json().ms).to.be.below(100))"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Remove the product",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/catalog/{{product}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "catalog",
+                "{{product}}"
+              ]
+            },
+            "description": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "The schedule",
+      "item": [
+        {
+          "name": "Search by meaning",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/tariff/search?q=men's leather hiking boots&provider=local&limit=8",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "tariff",
+                "search"
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "men's leather hiking boots"
+                },
+                {
+                  "key": "provider",
+                  "value": "local"
+                },
+                {
+                  "key": "limit",
+                  "value": "8"
+                }
+              ]
+            },
+            "description": ""
+          }
+        },
+        {
+          "name": "One tariff line",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/tariff/6403.91.60",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "tariff",
+                "6403.91.60"
+              ]
+            },
+            "description": ""
+          }
+        },
+        {
+          "name": "A heading and its options",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/outline/heading/6403",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "outline",
+                "heading",
+                "6403"
+              ]
+            },
+            "description": ""
+          }
+        },
+        {
+          "name": "A row and its options",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/outline/node/19919",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "outline",
+                "node",
+                "19919"
+              ]
+            },
+            "description": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "Other",
+      "item": [
+        {
+          "name": "Health",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/health",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "health"
+              ]
+            },
+            "description": ""
+          }
+        },
+        {
+          "name": "The report",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/report",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "report"
+              ]
+            },
+            "description": ""
+          }
+        }
+      ]
+    }
+  ]
+}
